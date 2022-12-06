@@ -35,7 +35,7 @@ _Note: You can also [compile from source]() the [latest commit](https://github.c
 
 * **AMD**: Zen, Zen+ and Zen 2.
 
-If you are still unsure, download all binaries and run the [bench](/Commands#bench) command.
+If you are still unsure, download all binaries and run the [bench](../Commands#bench) command.
 
 ---
 
