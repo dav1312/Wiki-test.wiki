@@ -3,12 +3,12 @@
 ### Threads
 
 Also known as "CPUs".
-**TODO**
+The amount of CPU threads that the engine will use, usually the higher the better.
 
 ### Hash
 
 Also known as "memory".
-**TODO**
+The amount of RAM that the engine will use, usually the higher the better.
 
 ### Depth
 
@@ -27,7 +27,7 @@ The top N moves and their [principal variations](#principal-variation) can be co
 ### Transposition Table
 
 Also known as "TT".
-**TODO**
+A database that stores results of previously performed searches.
 
 ### Lazy Symmetric Multiprocessing
 
@@ -48,7 +48,7 @@ Also known as "passing move".
 ### Principal Variation
 
 Also known as "PV".
-**TODO**
+The sequence of moves that the engine considers best and therefore expects to be played.
 
 ### Pruning
 
@@ -87,7 +87,7 @@ In order to maximize the efficiency of alpha-beta search, we optimally want to t
 ### Quiescence Search
 
 Also known as "qSearch".
-**TODO**
+Performed at the end of the main search, the purpose of this search is to only evaluate "quiet" positions, or positions where there are no winning tactical moves to be made.
 
 ## Evaluation
 
