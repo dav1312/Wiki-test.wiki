@@ -111,7 +111,7 @@ Also known as "memory". **TODO**
 
 #### Depth
 
-Counter of [iterative deepening](#Iterative_deepening) loop. Regardless of the name, there is no simple connection to depth.
+Counter of [iterative deepening](#iterative-deepening) loop. Regardless of the name, there is no simple connection to depth.
 
 #### Selective depth
 
