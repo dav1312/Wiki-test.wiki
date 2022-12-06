@@ -61,19 +61,19 @@ To get the best possible evaluation or the strongest move for a given position, 
 
 The following settings are important as well:
 
-#### [Threads](#threads-1)
+#### Threads
 
 tl;dr: Maximum - 1 or 2.
 
 Set the number of threads to the maximum available, possibly leaving 1 or 2 threads free for other tasks. SMT or Hyper-threading is beneficial, so normally the number of threads available is twice the number of cores available. Consumer hardware typically has at least 4-8 threads, Stockfish supports hundreds of threads.
 
-#### [Hash](#hash-1)
+#### Hash
 
 tl;dr: Maximum - 1 or 2GiB.
 
 Set the hash to nearly the maximum amount of memory (RAM) available, leaving some memory free for other tasks. The Hash can be any value, not just powers of two. The value is specified in MiB, and typical consumer hardware will have GiB of RAM. For a system with 8GiB of RAM one could use 6000 as a reasonable value for the Hash.
 
-#### [MultiPV](#multiple-pvs)
+#### MultiPV
 
 tl;dr: 1.
 
