@@ -1,5 +1,3 @@
-A compilation of certain terms that might be used throughout this wiki.
-
 ### General terms
 
 #### Threads
@@ -35,6 +33,10 @@ Also known as "TT".
 
 Also known as "Lazy SMP".
 The idea of executing the search function on N many threads and share the hash table. This allows for faster filling of the hash table, resulting in a faster and wider search.
+
+#### Iterative deepening
+
+The idea of performing consecutive searches at higher depths each time.
 
 #### Null Move
 
