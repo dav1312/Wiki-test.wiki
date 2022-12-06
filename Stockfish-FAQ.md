@@ -35,8 +35,6 @@ _Note: You can also [compile from source]() the [latest commit](https://github.c
 
 * **AMD**: Zen, Zen+ and Zen 2.
 
-If you are still unsure, download all binaries and run the [bench](../wiki/Commands#bench) command.
-
 ---
 
 ## Download a Chess GUI
@@ -59,14 +57,27 @@ If you are still unsure, download all binaries and run the [bench](../wiki/Comma
 
 ## Optimal settings
 
-#### Threads
-**TODO**
+To get the best possible evaluation or the strongest move for a given position, the key thing is to let Stockfish analyze long enough, using a recent release (or development version), properly selected for the CPU architecture.
 
-#### Hash
-**TODO**
+The following settings are important as well:
 
-#### MultiPV
-**TODO**
+#### [Threads](#threads-1)
+
+tl;dr: Maximum - 1 or 2.
+
+Set the number of threads to the maximum available, possibly leaving 1 or 2 threads free for other tasks. SMT or Hyper-threading is beneficial, so normally the number of threads available is twice the number of cores available. Consumer hardware typically has at least 4-8 threads, Stockfish supports hundreds of threads.
+
+#### [Hash](#hash-1)
+
+tl;dr: Maximum - 1 or 2GiB.
+
+Set the hash to nearly the maximum amount of memory (RAM) available, leaving some memory free for other tasks. The Hash can be any value, not just powers of two. The value is specified in MiB, and typical consumer hardware will have GiB of RAM. For a system with 8GiB of RAM one could use 6000 as a reasonable value for the Hash.
+
+#### [MultiPV](#multiple-pvs)
+
+tl;dr: 1.
+
+A higher value weakens the quality of the best move computed, as resources are used to compute other moves.
 
 ---
 
@@ -78,38 +89,19 @@ On the other hand, the GUI must carefully check fens. If you find a GUI through 
 
 ---
 
-## Cluster version
-
-There is a branch developed with a MPI cluster implementation of Stockfish, allowing stockfish to run on clusters of compute nodes connected with a high-speed network. See https://github.com/official-stockfish/Stockfish/pull/1571 for some discussion of the initial implementation and https://github.com/official-stockfish/Stockfish/pull/1931 for some early performance results.
-
-Feedback on this branch is welcome! Here are some git commands for people interested to test this MPI/Cluster idea:
-
-1. If you don't have the cluster branch yet on your local git repository, you can download the latest state of the `official-stockfish/cluster` branch (See also https://github.com/official-stockfish/Stockfish/tree/cluster), then switch to it with the following commands:
-```bash
-git fetch official cluster:cluster
-git checkout -f cluster
-```
-
-2. After switching to the cluster branch as above, see the README.md for detailed instructions on how to compile and run the branch. TL;DR:
-```bash
-make clean
-make -j ARCH=x86-64-modern COMPILER=mpic++ build
-mpirun -np 4 ./stockfish bench
-```
-
----
-
 ## Common terms
 
 ### General terms
 
 #### Threads
 
-Also known as "CPUs". **TODO**
+Also known as "CPUs".
+**TODO**
 
 #### Hash
 
-Also known as "memory". **TODO**
+Also known as "memory".
+**TODO**
 
 #### Depth
 
@@ -117,85 +109,40 @@ Counter of [iterative deepening](#iterative-deepening) loop. Regardless of the n
 
 #### Selective depth
 
-Also known as "seldepth", is the depth of the deepest principal variation line in the search.
+Also known as "seldepth".
+Is the depth of the deepest principal variation line in the search.
 
-#### Multiple PVs
+#### MultiPV
 
-Also known as "MultiPV", "number of lines" or "multiple lines". **TODO**
-
-#### Tablebase
-
-**TODO**
-
-#### Transposition Table
-
-Also known as "TT". **TODO**
+Also known as "number of lines" or "multiple lines".
+The top N moves and their principal variations can be computed. This gives additional insight in the options of the position. However, in Stockfish, this weakens the quality of the best move computed, as resources are used to compute other moves.
 
 #### Lazy Symmetric Multiprocessing
 
-Also known as "Lazy SMP", is the idea of executing the search function on N many threads and share the hash table. This allows for faster filling of the hash table, resulting in a faster and wider search.
-
-#### Iterative deepening
-
-The idea of performing consecutive searches at higher depths each time.
+Also known as "Lazy SMP".
+The idea of executing the search function on N many threads and share the hash table. This allows for faster filling of the hash table, resulting in a faster and wider search.
 
 ### Principal Variation Search
-
-#### Principal Variation
-
-Also known as "PV". **TODO**
 
 #### Pruning
 
 The idea of ignoring certain parts of the search tree in order to reduce the amount of time it takes to execute a search.
 
-##### Null Move Pruning
-
-**TODO**
-
-##### Futility Pruning
-
-**TODO**
-
-##### Late Move Pruning
-
-**TODO**
-
-#### Extensions
-
-**TODO**
-
-##### Singular Extensions
-
-**TODO**
-
-##### Check Extensions
-
-**TODO**
-
 #### Move Ordering
 
 In order to maximize the efficiency of alpha-beta search, we optimally want to try the best moves first.
-
-#### Quiescence Search
-
-Also known as "qSearch". **TODO**
 
 ### Evaluation
 
 #### Handcrafted Evaluation
 
-##### Handcrafted Evaluation
-
-###### Handcrafted Evaluation
-
-####### Handcrafted Evaluation
-
-Also known as "classic", "classical" or "HCE". **TODO**
+Also known as "classic", "classical" or "HCE".
+**TODO**
 
 #### Efficiently Updatable Neural Network
 
-Also known as "NNUE". **TODO**
+Also known as "NNUE".
+**TODO**
 
 ---
 
