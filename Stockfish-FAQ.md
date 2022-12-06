@@ -112,10 +112,15 @@ Counter of [iterative deepening](#iterative-deepening) loop. Regardless of the n
 Also known as "seldepth".
 Is the depth of the deepest principal variation line in the search.
 
-#### MultiPV
+#### Multiple PVs
 
 Also known as "number of lines" or "multiple lines".
 The top N moves and their principal variations can be computed. This gives additional insight in the options of the position. However, in Stockfish, this weakens the quality of the best move computed, as resources are used to compute other moves.
+
+#### Transposition Table
+
+Also known as "TT".
+**TODO**
 
 #### Lazy Symmetric Multiprocessing
 
@@ -124,13 +129,47 @@ The idea of executing the search function on N many threads and share the hash t
 
 ### Principal Variation Search
 
+#### Principal Variation
+
+Also known as "PV".
+**TODO**
+
 #### Pruning
 
 The idea of ignoring certain parts of the search tree in order to reduce the amount of time it takes to execute a search.
 
+##### Null Move Pruning
+
+**TODO**
+
+##### Futility Pruning
+
+**TODO**
+
+##### Late Move Pruning
+
+**TODO**
+
+#### Extensions
+
+**TODO**
+
+##### Singular Extensions
+
+**TODO**
+
+##### Check Extensions
+
+**TODO**
+
 #### Move Ordering
 
 In order to maximize the efficiency of alpha-beta search, we optimally want to try the best moves first.
+
+#### Quiescence Search
+
+Also known as "qSearch".
+**TODO**
 
 ### Evaluation
 
