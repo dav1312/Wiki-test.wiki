@@ -139,6 +139,10 @@ The idea of performing consecutive searches at higher depths each time.
 
 ### Principal Variation Search
 
+#### Principal Variation
+
+Also known as "PV". **TODO**
+
 #### Pruning
 
 The idea of ignoring certain parts of the search tree in order to reduce the amount of time it takes to execute a search.
