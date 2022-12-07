@@ -304,18 +304,18 @@ machines running macOS 10.7, macOS 10.9 and macOS 10.13.
 2) Install Apple command-line developer tools for Xcode, by typing the following
    command in a Terminal:
 
-```bash
-sudo xcode-select --install
-```
+    ```bash
+    sudo xcode-select --install
+    ```
 
 3) Go to the Stockfish "src" directory, then try a default build and run Stockfish:
 
-```bash
-make clean
-make build
-make net
-./stockfish
-```
+    ```bash
+    make clean
+    make build
+    make net
+    ./stockfish
+    ```
 
 4) If step 3 worked, congrats! You have a compiler recent enough on your Mac
 to compile Stockfish. If not, continue with step 5 to install GNU gcc10 :-)
@@ -327,9 +327,9 @@ section of the page.
 6) Use the "port" command to install the gcc10 package of MacPorts by typing the
 following command:
 
-```bash
-sudo port install gcc10
-```
+    ```bash
+    sudo port install gcc10
+    ```
 
 With this step, MacPorts will install the gcc10 compiler under the name "g++-mp-10"
 in the /opt/local/bin directory:
@@ -343,12 +343,12 @@ which g++-mp-10
 7) You can now go back to the "src" directory of Stockfish, and try to build
 Stockfish by pointing at the right compiler:
 
-```bash
-make clean
-make build COMP=gcc COMPCXX=/opt/local/bin/g++-mp-10
-make net
-./stockfish
-```
+    ```bash
+    make clean
+    make build COMP=gcc COMPCXX=/opt/local/bin/g++-mp-10
+    make net
+    ./stockfish
+    ```
 
 8) Enjoy Stockfish on macOS!
 
