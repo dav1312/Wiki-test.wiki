@@ -1,6 +1,6 @@
 ## Download Stockfish
 
-_Note: Stockfish is a **command line program**. You may want to use it in your own UCI-compatible chess GUI._
+_Note: Stockfish is a **command line program**. You may want to use it in your own UCI-compatible [chess GUI](#download-a-chess-gui)._
 
 ### Official
 
