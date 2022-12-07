@@ -22,7 +22,7 @@ _Note: Stockfish is a **command line program**. You may want to use it in your o
 
 * https://abrok.eu/stockfish/
 
-_Note: You can also [compile from source]() the [latest commit](https://github.com/official-stockfish/Stockfish/commit/master)._ **TODO**: Compile from source wiki page
+_Note: You may also try [[compiling from source]] the [latest commit](https://github.com/official-stockfish/Stockfish/commit/master)._
 
 ### Choosing a binary
 
