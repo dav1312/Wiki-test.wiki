@@ -63,7 +63,7 @@ The following settings are important as well:
 
 #### Threads
 
-tl;dr: Maximum - 1 or 2.
+tl;dr: Maximum - 1 or 2 threads.
 
 Set the number of threads to the maximum available, possibly leaving 1 or 2 threads free for other tasks. SMT or Hyper-threading is beneficial, so normally the number of threads available is twice the number of cores available. Consumer hardware typically has at least 4-8 threads, Stockfish supports hundreds of threads.
 
