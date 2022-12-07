@@ -1,9 +1,3 @@
-# Linux
-
-**TODO**
-
----
-
 # Windows
 
 ## About MSYS2 & MinGW-w64
@@ -585,3 +579,168 @@ your device CPU has processor cores. Especially in Analysis mode, when Stockfish
 extended amounts of time, this might suck your device battery empty quite quickly._
 
 Enjoy!
+
+---
+
+# Cross compilation
+
+## For Windows in Ubuntu
+
+The script works with Ubuntu 18.04, Ubuntu 21.10 and Ubuntu 22.04, other versions could still have a packaging bug.
+
+<details><summary>Click to view</summary>
+
+```bash
+#!/bin/bash
+# functions to build Stockfish
+_build_sf () {
+make build ARCH=x86-64$1 COMP=mingw -j
+make strip COMP=mingw
+mv stockfish.exe ../../stockfish-x64${1}.exe
+make clean COMP=mingw
+}
+
+_build_sf_pgo () {
+make profile-build ARCH=x86-64$1 COMP=mingw PGOBENCH="wine ./stockfish.exe bench" -j
+make strip COMP=mingw
+mv stockfish.exe ../../stockfish-x64${1}-pgo.exe
+make clean COMP=mingw
+}
+
+# full-upgrade and install required packages
+sudo apt update && sudo apt full-upgrade -y && sudo apt autoremove -y && sudo apt clean
+sudo apt install -y \
+  make \
+  mingw-w64 \
+  git \
+  wine64 \
+  binutils
+
+# clone Stockfish source code
+git clone --single-branch --branch master https://github.com/official-stockfish/Stockfish.git
+cd Stockfish/src
+
+# build Stockfish executables
+# to speedup the building process you can keep only the section fitting your CPU architecture
+
+# build the binary for CPUs without popcnt and bmi2 instructions (e.g. older than Intel Sandy Bridge)
+_build_sf_pgo
+  
+# build the binary for CPU with popcnt instruction (e.g. Intel Sandy Bridge)
+if [ "$(x86_64-w64-mingw32-c++-posix -Q -march=native --help=target | grep mpopcnt | grep enabled)" ] ; then
+  _build_sf_pgo -modern
+else
+  _build_sf -modern
+fi
+  
+# build the binary for CPU with bmi2 instruction (e.g. Intel Haswell or newer)
+if [ "$(x86_64-w64-mingw32-c++-posix -Q -march=native --help=target | grep mbmi2 | grep enabled)" ] ; then
+  _build_sf_pgo -bmi2
+else
+  _build_sf -bmi2
+fi
+```
+</details>
+
+## For all platforms using Zig
+
+[Zig](https://ziglang.org/) is a programming language in early development stage that is binary compatible with C.
+The Zig toolchain, based on LLVM, ships the source code of all the required libraries to easily cross compile Zig/C/C++ code for several CPU Architecture and OS combinations. All the work required is to set as target the proper supported [triple \<arch-os-abi\>](https://github.com/ziglang/zig-bootstrap#supported-triples) (eg `x86_64-windows-gnu`, `aarch64-linux-musl`).
+
+You can use Zig:
+* installing Zig with a [package manager](https://github.com/ziglang/zig/wiki/Install-Zig-from-a-Package-Manager) for your OS, or
+* unzipping the [Zig archive](https://ziglang.org/download/) (~50 Mbi) and setting the PATH for the shell with `export PATH=/home/username/zig:$PATH`
+
+Note: `snap` does not work on WSL, download the archive. 
+
+Here is a script to cross compile from a clean Ubuntu a static build of Stockfish targeting an armv8 or armv7 CPU running on Linux or Android:
+
+<details><summary>Click to view</summary>
+
+```bash
+# Use a clean Ubuntu to cross compile
+# a static build for armv8 and armv7 on Linux/Android
+
+# one time configuration
+sudo apt update && sudo apt install -y make git
+sudo snap install zig --classic --edge
+sudo apt install -y qemu-user
+
+# armv8 static build with musl libc
+git clone https://github.com/official-stockfish/Stockfish.git
+cd Stockfish/src
+make -j build ARCH=armv8 COMP=gcc CXX="zig c++ -target aarch64-linux-musl"
+
+# test: qemu's magic at work
+qemu-aarch64 stockfish compiler
+qemu-aarch64 stockfish bench
+
+# armv7 static build with musl libc
+# comment out "-latomic" flag in Makefile
+make clean
+make -j build ARCH=armv7 COMP=gcc CXX="zig c++ -target arm-linux-musleabihf"
+
+# test: qemu's magic at work
+qemu-arm stockfish compiler
+qemu-arm stockfish bench
+
+```
+</details>
+
+Here is a script to cross compile from a msys2 msys/mingw-w64 shell a static build of Stockfish targeting an armv8 or armv7 CPU running on Linux or Android:
+
+<details><summary>Click to view</summary>
+
+```bash
+# Use msys2 to cross compile
+# a static build for armv8 and armv7 on Linux/Android
+
+# one time configuration
+pacman -S --noconfirm --needed git make unzip
+wget https://ziglang.org/builds/zig-windows-x86_64-0.10.0-dev.2220+802f22073.zip
+unzip zig-windows-x86_64-0.10.0-dev.2220+802f22073.zip
+PATH=$(pwd)/zig-windows-x86_64-0.10.0-dev.2220+802f22073:${PATH}
+
+# armv8 static build with musl libc
+git clone https://github.com/official-stockfish/Stockfish.git
+cd Stockfish/src
+make -j build ARCH=armv8 COMP=gcc CXX="zig c++ -target aarch64-linux-musl"
+mv stockfish.exe stockfish_armv8
+```
+</details>
+
+---
+
+# Lower compilation time
+
+It is possible to lower the compile time on cpu multi core using make with the flag *-j \<n_jobs\>*, where \<n_jobs\> is the number of jobs (commands) to run simultaneously. The flag *-j* enables one job for each logical CPU core. 
+
+```bash
+make -j <n_jobs> profile-build ARCH=x86-64-modern COMP=mingw
+```
+
+---
+
+# Optimize for your CPU
+
+To get the max speedup for your CPU (1.5% on Ivy Bridge) simply prepend the shell variable `CXXFLAGS='-march=native'` to the `make` command. At example, for a CPU Sandy/Ivy Bridge use this command:
+
+```bash
+CXXFLAGS='-march=native' make -j profile-build ARCH=x86-64-modern COMP=gcc
+```
+
+To view the compiler flags for your CPU: 
+
+```
+# for gcc
+gcc -Q -march=native --help=target | grep -v "\[disabled\]"
+
+# for clang
+clang -E - -march=native -###
+```
+
+*-march=native* implies *-mtune=native*, below a high level explanation of the compiler flags *-march* and *-mtune*, view the [gcc manual](https://gcc.gnu.org/onlinedocs/gcc-5.3.0/gcc/x86-Options.html#x86-Options) for more technically sound details:
+
+  * *-march*: determines what instruction sets are used in the binary. An instruction set is the list of commands implemented by the cpu. **The generated code may not run at all on processors other than the one indicated.**
+
+  * *-mtune*: determines the cost model that is used when generating code. The cost model describes how long it takes the cpu to do operations. This information is used by the scheduler to decide what operations to use and in what order.
