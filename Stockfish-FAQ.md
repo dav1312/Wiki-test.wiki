@@ -39,7 +39,26 @@ _Note: You may also try [[compiling from source]] the [latest commit](https://gi
 
 ## Download a Chess GUI
 
-**TODO**
+A chess graphical user interface allows you to interact with the engine in a user friendly way.
+
+Popular GUIs are:
+
+* Free:
+  * [Arena](http://www.playwitharena.de/)
+  * [BanksiaGUI](https://banksiagui.com/download/)
+  * [Cutechess](https://github.com/cutechess/cutechess/releases)
+  * [Nibbler](https://github.com/rooklift/nibbler/releases)
+  * [Scid vs. PC](https://scidvspc.sourceforge.net/#toc3)
+  * [Lucas Chess](https://lucaschess.pythonanywhere.com/downloads)
+
+* Paid:
+  * [Chessbase](https://chessbase.com/)
+
+_Note: If you don't want to download a GUI, you can also use some of the available online interfaces. Keep in mind that you might not get the latest version of Stockfish and settings might be limited._
+
+* Online:
+  * [Lichess analysis](https://lichess.org/analysis)
+  * [Chess.com analysis](https://www.chess.com/analysis)
 
 ---
 
