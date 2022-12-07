@@ -16,13 +16,13 @@ _Note: Stockfish is a **command line program**. You may want to use it in your o
 4. Scroll to the bottom of the page
 5. Select the corresponding binary
 
+_Note: You may also try [[compiling from source]] the [latest commit](https://github.com/official-stockfish/Stockfish/commit/master)._
+
 ### Unofficial
 
 #### Latest development builds
 
 * https://abrok.eu/stockfish/
-
-_Note: You may also try [[compiling from source]] the [latest commit](https://github.com/official-stockfish/Stockfish/commit/master)._
 
 ### Choosing a binary
 
