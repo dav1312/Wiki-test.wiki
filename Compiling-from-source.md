@@ -57,8 +57,7 @@ This works with all the Windows versions.
 
 1. Using your favorite text editor, copy and paste the following bash script, calling it `makefish.sh`:
 
-* 64-bit Windows
-<details><summary>Click to view</summary>
+<details><summary>64-bit Windows</summary>
 
 ```bash
 #!/bin/bash
@@ -105,8 +104,7 @@ cd
 ```
 </details>
 
-* 32-bit Windows
-<details><summary>Click to view</summary>
+<details><summary>32-bit Windows</summary>
 
 ```bash
 #!/bin/bash
@@ -152,8 +150,7 @@ With Windows version older than Windows 10 you could need to install the Microso
 
 1. Using your favorite text editor, copy and paste the following bash script, calling it `makefish.sh`:
 
-* 64-bit Windows
-<details><summary>Click to view</summary>
+<details><summary>64-bit Windows</summary>
 
 ```bash
 #!/bin/bash
