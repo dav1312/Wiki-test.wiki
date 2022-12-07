@@ -185,6 +185,36 @@ cd
 3. Navigate to wherever you saved the script (e.g. type and execute `cd '/d/Program Files/Stockfish'` to navigate to `D:\Program Files\Stockfish`).
 4. Run the script by typing and executing `bash makefish.sh`.
 
+## Microsoft Visual Studio
+
+_Note: Building Stockfish with Visual Studio is **not officialy supported**._
+
+It is required to explicitly set the stack reserve to avoid crashes. See point 5. below.
+
+If you want to use MSVC to get a "optimized" build, you can change these settings in the IDE:
+
+1. Add "NDEBUG;USE_POPCNT;USE_PEXT" to preprocessor definitions.
+2. Optimization flags: /O2, /Oi, /Ot, /Oy, /GL
+3. Static link with runtime: /MT.
+4. Disable stack cookies: /GS-.
+5. Set stack reserve to 8388608 in under Linker -> System or use the linker option /STACK:reserve=8388608. 
+6. Disable debugging information in compiler/linker.
+7. Make a PGO instrument build(set under General), it should depend on "pgort140.dll" and it probably won't start.
+8. Copy pgort140.dll from "C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\VC\Tools\MSVC\14.16.27023\bin\Hostx64\x64" to the output folder.
+9. Run bench with the instrument build(very slow) and quit, it should generate "Stockfish.pgd" and "Stockfish!1.pgc".
+10. Make a PGO optimized build(set under General), should show something like:
+
+```
+1>0 of 0 ( 0.0%) original invalid call sites were matched.
+1>0 new call sites were added.
+1>54 of 4076 (  1.32%) profiled functions will be compiled for speed, and the rest of the functions will be compiled for size
+1>18615 of 46620 inline instances were from dead/cold paths
+1>4076 of 4076 functions (100.0%) were optimized using profile data
+1>14499840744 of 14499840744 instructions (100.0%) were optimized using profile data
+```
+
+11. Enjoy, local tests show comparable speed to GCC builds.
+
 ## Troubleshooting
 
 If this tutorial will not work on your pc, you may try to change the `Windows Security` settings in via `Windows Security` >> `App & Browser Control` >> `Exploit Protection Settings`:
@@ -251,37 +281,6 @@ else
   echo "folder error"
 fi
 ```
-
-
-### Visual Studio
-
-_Note: Building Stockfish with Visual Studio is **not officialy supported**._
-
-It is required to explicitly set the stack reserve to avoid crashes. See point 5. below.
-
-If you want to use MSVC to get a "optimized" build, you can change these settings in the IDE:
-
-1. Add "NDEBUG;USE_POPCNT;USE_PEXT" to preprocessor definitions.
-2. Optimization flags: /O2, /Oi, /Ot, /Oy, /GL
-3. Static link with runtime: /MT.
-4. Disable stack cookies: /GS-.
-5. Set stack reserve to 8388608 in under Linker -> System or use the linker option /STACK:reserve=8388608. 
-6. Disable debugging information in compiler/linker.
-7. Make a PGO instrument build(set under General), it should depend on "pgort140.dll" and it probably won't start.
-8. Copy pgort140.dll from "C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\VC\Tools\MSVC\14.16.27023\bin\Hostx64\x64" to the output folder.
-9. Run bench with the instrument build(very slow) and quit, it should generate "Stockfish.pgd" and "Stockfish!1.pgc".
-10. Make a PGO optimized build(set under General), should show something like:
-
-```
-1>0 of 0 ( 0.0%) original invalid call sites were matched.
-1>0 new call sites were added.
-1>54 of 4076 (  1.32%) profiled functions will be compiled for speed, and the rest of the functions will be compiled for size
-1>18615 of 46620 inline instances were from dead/cold paths
-1>4076 of 4076 functions (100.0%) were optimized using profile data
-1>14499840744 of 14499840744 instructions (100.0%) were optimized using profile data
-```
-
-11. Enjoy, local tests show comparable speed to GCC builds.
 
 ---
 
