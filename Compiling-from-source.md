@@ -1,3 +1,107 @@
+# General
+
+`make target ARCH=arch [COMP=compiler] [COMPCXX=cxx]`
+
+## Targets
+
+```
+help                > Display architecture details
+build               > Standard build
+net                 > Download the default nnue net
+profile-build       > Faster build (with profile-guided optimization)
+strip               > Strip executable
+install             > Install executable
+clean               > Clean up
+```
+
+## Archs
+
+```
+x86-64-vnni512      > x86 64-bit with vnni support 512bit wide
+x86-64-vnni256      > x86 64-bit with vnni support 256bit wide
+x86-64-avx512       > x86 64-bit with avx512 support
+x86-64-avxvnni      > x86 64-bit with avxvnni support
+x86-64-bmi2         > x86 64-bit with bmi2 support
+x86-64-avx2         > x86 64-bit with avx2 support
+x86-64-sse41-popcnt > x86 64-bit with sse41 and popcnt support
+x86-64-modern       > common modern CPU, currently x86-64-sse41-popcnt
+x86-64-ssse3        > x86 64-bit with ssse3 support
+x86-64-sse3-popcnt  > x86 64-bit with sse3 and popcnt support
+x86-64              > x86 64-bit generic (with sse2 support)
+x86-32-sse41-popcnt > x86 32-bit with sse41 and popcnt support
+x86-32-sse2         > x86 32-bit with sse2 support
+x86-32              > x86 32-bit generic (with mmx and sse support)
+ppc-64              > PPC 64-bit
+ppc-32              > PPC 32-bit
+armv7               > ARMv7 32-bit
+armv7-neon          > ARMv7 32-bit with popcnt and neon
+armv8               > ARMv8 64-bit with popcnt and neon
+e2k                 > Elbrus 2000
+apple-silicon       > Apple silicon ARM64
+general-64          > unspecified 64-bit
+general-32          > unspecified 32-bit
+riscv64             > RISC-V 64-bit
+```
+
+## Compilers
+
+```
+gcc                 > Gnu compiler (default)
+mingw               > Gnu compiler with MinGW under Windows
+clang               > LLVM Clang compiler
+icc                 > Intel compiler
+ndk                 > Google NDK to cross-compile for Android
+```
+
+## Simple examples
+
+If you don't know what to do, you likely want to run:
+
+Fast compile for most common modern CPUs
+```bash
+make -j build ARCH=x86-64-modern
+```
+Slow compile for 64-bit systems
+```bash
+make -j build ARCH=x86-64
+```
+Slow compile for 32-bit systems
+```bash
+make -j build ARCH=x86-32
+```
+
+## Advanced examples
+
+For experienced users looking for performance:
+
+```bash
+make help ARCH=x86-64-bmi2
+```
+```bash
+make -j profile-build ARCH=x86-64-bmi2 COMP=gcc COMPCXX=g++-9.0
+```
+```bash
+make -j build ARCH=x86-64-ssse3 COMP=clang
+```
+
+_See also: [How to lower compilation time](#lower-compilation-time) and [How to optimize for your CPU](#optimize-for-your-cpu)._
+
+---
+
+# Linux
+
+On Unix-like systems, it should be easy to compile Stockfish directly from the source code with the included Makefile in the folder `src`.
+
+In general it is recommended to run `make help` to see a list of make targets with corresponding descriptions.
+
+```bash
+cd src
+make help
+make -j build ARCH=x86-64-modern
+```
+
+---
+
 # Windows
 
 ## About MSYS2 & MinGW-w64
