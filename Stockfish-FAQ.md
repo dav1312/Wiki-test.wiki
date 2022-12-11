@@ -1,82 +1,22 @@
-## Download Stockfish
+## Interpretation of the Stockfish evaluation.
 
-_Note: Stockfish is a **command line program**. You may want to use it in your own UCI-compatible [chess GUI](#download-a-chess-gui)._
+The evaluation of a position that results from search has traditionally been measured in `pawns` or `centipawns` (1 pawn = 100 centipawns). A value of 1, implied a 1 pawn advantage. However, with engines being so strong, and the NNUE evaluation being much less tied to material value, a new scheme was needed. The new normalized evaluation is now linked to the probability of winning, with a 1.0 pawn advantage being a 0.5 (that is 50%) win probability. An evaluation of 0.0 means equal chances for a win or a loss, but also nearly 100% chance of a draw.
 
-### Official
+Some GUIs will be able to show the win/draw/loss probabilities directly, when the `UCI_ShowWDL` engine option is set to `True`.
 
-#### Latest release
+The full plots of win, loss and draw probability are given below. From these probabilities, one can also obtain the expected match score.
 
-* https://stockfishchess.org/download/
+|                                                         Probabilities                                                        |                                                     Expected match score                                                     |
+|:----------------------------------------------------------------------------------------------------------------------------:|:----------------------------------------------------------------------------------------------------------------------------:|
+| <img src="https://user-images.githubusercontent.com/4202567/206894542-a5039063-09ff-4f4d-9bad-6e850588cac9.png" width="400"> | <img src="https://user-images.githubusercontent.com/4202567/206895934-f861a6a8-2e60-4592-a8f1-89d9aad8dac4.png" width="400"> |
 
-#### Latest development builds
-
-1. [Log in to Github](https://github.com/login/)
-2. Navigate our [Actions](https://github.com/official-stockfish/Stockfish/actions?query=branch%3Amaster+event%3Apush+is%3Asuccess)
-3. Click on the first workflow run
-4. Scroll to the bottom of the page
-5. Select the corresponding binary
-
-_Note: You may also try [[compiling from source]] the [latest commit](https://github.com/official-stockfish/Stockfish/commit/master)._
-
-### Unofficial
-
-#### Latest development builds
-
-* https://abrok.eu/stockfish/
-
-### Choosing a binary
-
-#### BMI2
-
-* **Intel**: 4th Gen and newer.
-* **AMD**: Zen 3 and newer.
-
-#### AVX2
-
-* **AMD**: Zen, Zen+ and Zen 2.
-
----
-
-## Download a Chess GUI
-
-A chess graphical user interface allows you to interact with the engine in a user friendly way.
-
-Popular GUIs are:
-
-* Free:
-  * [Arena](http://www.playwitharena.de/)
-  * [BanksiaGUI](https://banksiagui.com/download/)
-  * [Cutechess](https://github.com/cutechess/cutechess/releases)
-  * [Nibbler](https://github.com/rooklift/nibbler/releases)
-  * [Scid vs. PC](https://scidvspc.sourceforge.net/#toc3)
-  * [Lucas Chess](https://lucaschess.pythonanywhere.com/downloads)
-
-* Paid:
-  * [Chessbase](https://chessbase.com/)
-
-_Note: If you don't want to download a GUI, you can also use some of the available online interfaces. Keep in mind that you might not get the latest version of Stockfish and settings might be limited._
-
-* Online:
-  * [Lichess analysis](https://lichess.org/analysis)
-  * [Chess.com analysis](https://www.chess.com/analysis)
-
----
-
-## Play against Stockfish
-
-**TODO**
-
----
-
-## Analyze with Stockfish
-
-**TODO**
+The probability of winning or drawing a game, of course, depends on the opponent and the time control. With bullet games, the draw rate will lower, and against a weak opponent, even a negative score could result in a win. These graphs have been generated from a model derived from Fishtest data for Stockfish playing against Stockfish (so an equally strong opponent), at 60+0.6s per game. The curves are expected to evolve, i.e. as the engines get stronger, an evaluation of 0.0 will approach the 100% draw limit. These curves are for SF15.1 (Dec 2022).
 
 ---
 
 ## Optimal settings
 
-To get the best possible evaluation or the strongest move for a given position, the key thing is to let Stockfish analyze long enough, using a recent release (or development version), properly selected for the CPU architecture.
+To get the best possible evaluation or the strongest move for a given position, the key is to let Stockfish analyze long enough, using a recent release (or development version), properly selected for the CPU architecture.
 
 The following settings are important as well:
 
@@ -88,7 +28,7 @@ Set the number of threads to the maximum available, possibly leaving 1 or 2 thre
 
 #### Hash
 
-tl;dr: Maximum - 1 or 2GiB.
+tl;dr: Maximum - 1 or 2GiB RAM.
 
 Set the hash to nearly the maximum amount of memory (RAM) available, leaving some memory free for other tasks. The Hash can be any value, not just powers of two. The value is specified in MiB, and typical consumer hardware will have GiB of RAM. For a system with 8GiB of RAM one could use 6000 as a reasonable value for the Hash.
 
