@@ -1,4 +1,4 @@
-## Download
+## Download Stockfish
 
 _Note: Stockfish is a **command line program**. You may want to use it in your own UCI-compatible [chess GUI](#download-a-chess-gui)._
 
@@ -26,14 +26,12 @@ _Note: You may also try [[compiling from source]] the [latest commit](https://gi
 
 ### Choosing a binary
 
-#### BMI2
+* **BMI2**
+  * **Intel**: 4th Gen and newer.
+  * **AMD**: Zen 3 and newer.
 
-* **Intel**: 4th Gen and newer.
-* **AMD**: Zen 3 and newer.
-
-#### AVX2
-
-* **AMD**: Zen, Zen+ and Zen 2.
+* **AVX2**
+  * **AMD**: Zen, Zen+ and Zen 2.
 
 ---
 
@@ -80,7 +78,7 @@ _Note: If you don't want to download a GUI, you can also use some of the availab
 
    <img src="https://user-images.githubusercontent.com/63931154/206901703-a6538e9f-352b-4a6e-9c89-be804d57f010.png" width="300">
 
-## Nibbler
+### Nibbler
 
 1. Engine > Choose engine...
 
@@ -121,3 +119,17 @@ _Note: Please check our [FAQ guide](Stockfish-FAQ#optimal-settings) to set the o
    <img src="https://user-images.githubusercontent.com/63931154/206903150-e0fa28c8-60dd-4f82-aea2-5cf35c6fa56d.png" width="300"><br>
 
    <img src="https://user-images.githubusercontent.com/63931154/206903463-d96e3a59-52b6-4966-aed2-716c9f9c6c24.png" width="300">
+
+---
+
+## Play against Stockfish
+
+**TODO**
+
+---
+
+## Analyze with Stockfish
+
+**TODO**
+
+---
