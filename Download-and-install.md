@@ -108,13 +108,13 @@ _Note: Please check our [FAQ guide](Stockfish-FAQ#optimal-settings) to set the o
 
    <img src="https://user-images.githubusercontent.com/63931154/206902419-4a2a5580-2d66-4ea1-97f2-93bc2ff846bd.png" width="300">
 
-## Lichess
+### Lichess
 
 * In the menu
 
    <img src="https://user-images.githubusercontent.com/63931154/206903008-a672ea93-09a0-4ca7-94e0-2d1228c7c25d.png" width="300">
 
-## Chess.com
+### Chess.com
 
 * In the settings
 
