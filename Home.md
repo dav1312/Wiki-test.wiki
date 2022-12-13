@@ -31,10 +31,10 @@ If you're looking for any kind of assistance with Stockfish.
 
 # Related repositories
 
-* Trainer: https://github.com/glinscott/nnue-pytorch
-* Fishtest: https://github.com/glinscott/fishtest
-* Fishtest worker setup: https://github.com/ppigazzini/worker-setup
-* Website: https://github.com/daylen/stockfish-web
-* Mac app: https://github.com/daylen/stockfish-mac
-* Matetrack: https://github.com/vondele/matetrack
-* WDL-model: https://github.com/vondele/WLD_model
+* Trainer: [glinscott/nnue-pytorch](https://github.com/glinscott/nnue-pytorch)
+* Fishtest: [glinscott/fishtest](https://github.com/glinscott/fishtest)
+* Fishtest worker setup: [ppigazzini/worker-setup](https://github.com/ppigazzini/worker-setup)
+* Website: [daylen/stockfish-web](https://github.com/daylen/stockfish-web)
+* Mac app: [daylen/stockfish-mac](https://github.com/daylen/stockfish-mac)
+* Matetrack: [vondele/matetrack](https://github.com/vondele/matetrack)
+* WDL model: [vondele/WLD_model](https://github.com/vondele/WLD_model)
