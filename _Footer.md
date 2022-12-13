@@ -1,1 +1,1 @@
-This is a custom footer
+[stockfishchess.org](https://stockfishchess.org/)
