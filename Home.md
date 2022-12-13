@@ -26,5 +26,5 @@ If you're looking for any kind of assistance with Stockfish.
 
 * [Developers](Developers)
   * [Using Stockfish in your project](Developers#using-stockfish-in-your-own-project)
-  * [Contributing](Developers##participating-in-the-project)
+  * [Contributing](Developers#participating-in-the-project)
   * [Copying](https://github.com/official-stockfish/Stockfish/blob/master/Copying.txt)
