@@ -1,1 +1,28 @@
-Welcome to the Wiki-test wiki!
+[Stockfish](https://stockfishchess.org/) is a free, powerful and open-source UCI chess engine derived from Glaurung 2.1.  
+Stockfish is not a complete chess program and requires a UCI-compatible graphical user interface (GUI) (e.g. XBoard with PolyGlot, Scid, Cute Chess, eboard, Arena, Sigma Chess, Shredder, Chess Partner or Fritz) in order to be used comfortably.  
+Read the documentation for your GUI of choice for information about how to use Stockfish with it.
+
+* [Download and install](Download-and-usage#download-stockfish) using the official builds
+
+* [Build Stockfish](Compiling-from-source) from source
+  * [Linux](Compiling-from-source#linux)
+  * [Windows](Compiling-from-source#windows)
+  * [macOS](Compiling-from-source#macos)
+
+# Support
+
+If you're looking for any kind of assistance with Stockfish.
+
+* [Discord](https://discord.gg/GWDRS3kU6R)
+* [Github discussions](https://github.com/official-stockfish/Stockfish/discussions/categories/q-a)
+
+# Guides
+
+The community has created a few guides on how to use OBS Studio:
+* FAQ: [[Stockfish-FAQ]]
+* Install Stockfish in a GUI: [[Download-and-usage#install-in-a-chess-gui]]
+
+Developers see the getting started tutorial, contributing guidelines, and copying info:
+* [Using Stockfish in your project](Developers#using-stockfish-in-your-own-project)
+* [Contributing](Developers##participating-in-the-project)
+* [Copying](https://github.com/official-stockfish/Stockfish/blob/master/Copying.txt)
