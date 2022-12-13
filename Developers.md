@@ -44,9 +44,9 @@ New commits to stockfish can mostly be categorised in 2 categories:
 #### Non functional changes
 
 Changes that don't change the search behaviour, for example:
-1. Code cleanups
-2. Comments
-3. New commands
+* Code cleanups
+* Comments
+* New commands
 
 #### Functional changes
 
