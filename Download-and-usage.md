@@ -6,7 +6,14 @@ _Note: Stockfish is a **command line program**. You may want to use it in your o
 
 #### Latest release
 
-* https://stockfishchess.org/download/
+https://stockfishchess.org/download/
+
+* [Windows](https://stockfishchess.org/download/windows/)
+* [Linux](https://stockfishchess.org/download/linux/)
+* macOS
+  * [App Store](https://itunes.apple.com/us/app/stockfish/id801463932?ls=1&mt=12)
+  * `brew install stockfish`
+* [iOS](https://itunes.apple.com/us/app/smallfish-chess-for-iphone/id675049147?mt=8)
 
 #### Latest development builds
 
@@ -52,6 +59,7 @@ Popular GUIs are:
     * [Change settings](#nibbler-1)
   * [Scid vs. PC](https://scidvspc.sourceforge.net/#toc3)
   * [Lucas Chess](https://lucaschess.pythonanywhere.com/downloads)
+  * [XBoard](https://www.gnu.org/software/xboard/#download)
 
 * Paid:
   * [Chessbase](https://chessbase.com/)
@@ -98,7 +106,8 @@ _Note: Please check our [FAQ guide](Stockfish-FAQ#optimal-settings) to set the o
 
 * Right click in the engine name > Configure
 
-   <img src="https://user-images.githubusercontent.com/63931154/206901924-aad83991-dfde-4083-a29c-a565effca034.png" width="300">
+   <img src="https://user-images.githubusercontent.com/63931154/206901924-aad83991-dfde-4083-a29c-a565effca034.png" width="300"><br>
+   <img src="https://user-images.githubusercontent.com/63931154/206913983-82b8cf42-2a03-4896-9511-3472b1185a7e.png" width="300">
 
 ### Nibbler
 
@@ -117,19 +126,4 @@ _Note: Please check our [FAQ guide](Stockfish-FAQ#optimal-settings) to set the o
 * In the settings
 
    <img src="https://user-images.githubusercontent.com/63931154/206903150-e0fa28c8-60dd-4f82-aea2-5cf35c6fa56d.png" width="300"><br>
-
    <img src="https://user-images.githubusercontent.com/63931154/206903463-d96e3a59-52b6-4966-aed2-716c9f9c6c24.png" width="300">
-
----
-
-## Play against Stockfish
-
-**TODO**
-
----
-
-## Analyze with Stockfish
-
-**TODO**
-
----
