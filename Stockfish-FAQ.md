@@ -26,11 +26,15 @@ tl;dr: Maximum - 1 or 2 threads.
 
 Set the number of threads to the maximum available, possibly leaving 1 or 2 threads free for other tasks. SMT or Hyper-threading is beneficial, so normally the number of threads available is twice the number of cores available. Consumer hardware typically has at least 4-8 threads, Stockfish supports hundreds of threads.
 
+[More detailed results](https://github.com/official-stockfish/Stockfish/wiki/Useful-data#threading-efficiency-and-elo-gain) of the efficiency of threading are available.
+
 #### Hash
 
 tl;dr: Maximum - 1 or 2GiB RAM.
 
 Set the hash to nearly the maximum amount of memory (RAM) available, leaving some memory free for other tasks. The Hash can be any value, not just powers of two. The value is specified in MiB, and typical consumer hardware will have GiB of RAM. For a system with 8GiB of RAM one could use 6000 as a reasonable value for the Hash.
+
+[More detailed results](https://github.com/official-stockfish/Stockfish/wiki/Useful-data#elo-cost-of-small-hash) of the cost of too little hash are available.
 
 #### MultiPV
 
@@ -45,26 +49,3 @@ A higher value weakens the quality of the best move computed, as resources are u
 Stockfish may crash if fed incorrect fens, or fens with illegal positions. Full validation code is complex to write, and there is no established mechanism to communicate such an error back to the GUI.
 
 On the other hand, the GUI must carefully check fens. If you find a GUI through which you can crash Stockfish or any other engine, then by all means report it to that GUI's developers.
-
----
-
-## Contribute to Stockfish
-
-New commits to stockfish can mostly be categorised in 2 categories:
-* Non functional changes
-* Functional changes
-
-### Non functional changes
-
-Changes that don't change the search behaviour, for example:
-1. Code cleanups
-2. Comments
-3. New commands
-
-### Functional changes
-
-These change the search behaviour and lead to a different search tree.  
-Every functional patch (commit) has to be verified by [Fishtest](https://tests.stockfishchess.org/tests), our testing framework.
-
-You can follow the steps described in our Fishtest wiki, to create your first test.  
-https://github.com/glinscott/fishtest/wiki/Creating-my-first-test
