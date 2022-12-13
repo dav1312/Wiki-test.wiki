@@ -215,6 +215,9 @@ Parameters:
   * `infinite`  
     Search until the `stop` command. Do not exit the search without being told so in this mode!
 
+  * `perft <x>`  
+    A debugging function to walk the move generation tree of strictly legal moves to count all the leaf nodes of a certain depth.
+
 ### `stop`
 
 Stop calculating as soon as possible
