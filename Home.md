@@ -20,8 +20,11 @@ If you're looking for any kind of assistance with Stockfish.
 
 * General
   * [FAQ](Stockfish-FAQ)
-  * [Install Stockfish in a GUI](Download-and-usage#install-in-a-chess-gui)
-* [[Developers]]
+  * [Download Stockfish](Download-and-usage#download-stockfish)
+  * [Download GUI](Download-and-usage#download-a-chess-gui)
+  * [Install in GUI](Download-and-usage#install-in-a-chess-gui)
+
+* [Developers](Developers)
   * [Using Stockfish in your project](Developers#using-stockfish-in-your-own-project)
   * [Contributing](Developers##participating-in-the-project)
   * [Copying](https://github.com/official-stockfish/Stockfish/blob/master/Copying.txt)
