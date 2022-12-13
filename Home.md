@@ -18,8 +18,8 @@ If you're looking for any kind of assistance with Stockfish.
 
 # Guides
 
-* FAQ: [[Stockfish-FAQ]]
-* Install Stockfish in a GUI: [[Download-and-usage#install-in-a-chess-gui]]
+* [FAQ](Stockfish-FAQ)
+* [Install Stockfish in a GUI](Download-and-usage#install-in-a-chess-gui)
 
 Developers see the getting started tutorial, contributing guidelines, and copying info:
 * [Using Stockfish in your project](Developers#using-stockfish-in-your-own-project)
