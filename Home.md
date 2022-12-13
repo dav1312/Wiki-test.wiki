@@ -18,7 +18,6 @@ If you're looking for any kind of assistance with Stockfish.
 
 # Guides
 
-The community has created a few guides on how to use OBS Studio:
 * FAQ: [[Stockfish-FAQ]]
 * Install Stockfish in a GUI: [[Download-and-usage#install-in-a-chess-gui]]
 
