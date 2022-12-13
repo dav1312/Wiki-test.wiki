@@ -21,7 +21,7 @@ Stockfish's improvement over the last decade has been a great community effort. 
 
 ## Donating hardware
 
-Improving Stockfish requires a massive amount of testing. You can donate your hardware resources by installing the [Fishtest Worker][worker-link] and view the current tests on [Fishtest][fishtest-link].
+Improving Stockfish requires a massive amount of testing. You can donate your hardware resources by installing the [Fishtest Worker](https://github.com/glinscott/fishtest/wiki/Running-the-worker:-overview) and view the current tests on [Fishtest](https://tests.stockfishchess.org/tests).
 
 ## Improving the code
 
