@@ -38,9 +38,6 @@ The wiki has many techniques used in Stockfish are explained with a lot of backg
 ### Fishtest
 
 New commits to stockfish can mostly be categorised in 2 categories:
-* Non functional changes
-* Functional changes
-
 #### Non functional changes
 
 Changes that don't change the search behaviour, for example:
