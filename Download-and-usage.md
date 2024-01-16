@@ -194,4 +194,4 @@ _Note: Please check our [FAQ guide](Stockfish-FAQ#optimal-settings) to set the o
     <img src="https://user-images.githubusercontent.com/63931154/206903463-d96e3a59-52b6-4966-aed2-716c9f9c6c24.png" width="300">
 
 [encroissant-img]: https://github.com/official-stockfish/Stockfish/assets/63931154/d0c9ffb4-5665-4ba9-b87b-79d871b8adec
-[arena-img]: https://github.com/official-stockfish/Stockfish/assets/63931154/cf8fd526-f6b7-4ba4-9245-c0387c96158c
+[arena-img]: https://github.com/dav1312/Wiki-test/assets/63931154/96564d55-23fd-45b5-9623-c097ab8a3843
