@@ -71,7 +71,7 @@ A chess graphical user interface allows you to interact with the engine in a use
 [xboard]: https://github.com/official-stockfish/Stockfish/assets/63931154/e336adf5-b5d7-47b4-81d2-5c276d174648
 
 | [En Croissant](https://www.encroissant.org/) ([source code](https://github.com/franciscoBSalgueiro/en-croissant))<br>[How to install Stockfish](#en-croissant)<br>[Change settings](#en-croissant-1) | [Nibbler](https://github.com/rooklift/nibbler/releases/latest) ([source code](https://github.com/rooklift/nibbler))<br>[How to install Stockfish](#nibbler)<br>[Change settings](#nibbler-1) |
-|---|---|
+|:---|:---|
 | [![][encroissant]][encroissant] | [![][nibbler]][nibbler] |
 | [Arena](http://www.playwitharena.de/)<br>[How to install Stockfish](#arena)<br>[Change settings](#arena-1) | [Lichess Local Engine](https://github.com/fitztrev/lichess-tauri/releases/latest) ([source code](https://github.com/fitztrev/lichess-tauri)) (**WIP**)<br>[How to install Stockfish](#lichess-local-engine)<br>[Change settings](#lichess) |
 | [![][arena]][arena] | [![][lichesslocalengine]][lichesslocalengine] |
