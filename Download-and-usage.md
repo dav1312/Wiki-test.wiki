@@ -58,32 +58,19 @@ A chess graphical user interface allows you to interact with the engine in a use
 
 #### Computer
 
-[encroissant]: https://github.com/official-stockfish/Stockfish/assets/63931154/e7b46c8a-6d96-49c7-b3a3-885a7a450037
-[nibbler]: https://github.com/official-stockfish/Stockfish/assets/63931154/06d67bf8-4ed8-466f-a79d-c185c6103d51
-[arena]: https://github.com/official-stockfish/Stockfish/assets/63931154/c166fda2-2fd2-45e2-9239-d24222e5fb71
-[lichesslocalengine]: https://github.com/official-stockfish/Stockfish/assets/63931154/c5737058-befc-442f-8d65-75f151232269
-[banksia]: https://github.com/official-stockfish/Stockfish/assets/63931154/8aae852c-31f7-4e47-998f-4086fb19681c
-[cutechess]: https://github.com/official-stockfish/Stockfish/assets/63931154/67b6a236-3c50-4808-ad41-51a6c6299453
-[chessx]: https://github.com/official-stockfish/Stockfish/assets/63931154/e0b3df75-ad90-4edf-a70e-b7781db7eca7
-[lucaschess]: https://github.com/official-stockfish/Stockfish/assets/63931154/f4cf7eed-b74f-4e04-b962-fa44a3f2cba5
-[liground]: https://github.com/official-stockfish/Stockfish/assets/63931154/75692235-227a-415f-8e39-1d8f21c36d92
-[scidvspc]: https://github.com/official-stockfish/Stockfish/assets/63931154/d3d9ad5d-29f7-4675-be68-306195e53ca3
-[xboard]: https://github.com/official-stockfish/Stockfish/assets/63931154/e336adf5-b5d7-47b4-81d2-5c276d174648
-
-| [En Croissant](https://www.encroissant.org/) ([source code](https://github.com/franciscoBSalgueiro/en-croissant))<br>[How to install Stockfish](#en-croissant)<br>[Change settings](#en-croissant-1) | [Nibbler](https://github.com/rooklift/nibbler/releases/latest) ([source code](https://github.com/rooklift/nibbler))<br>[How to install Stockfish](#nibbler)<br>[Change settings](#nibbler-1) |
+| **[En Croissant](https://www.encroissant.org/)** ([source code](https://github.com/franciscoBSalgueiro/en-croissant))<br>[How to install Stockfish](#en-croissant)<br>[Change settings](#en-croissant-1) | **[Nibbler](https://github.com/rooklift/nibbler/releases/latest)** ([source code](https://github.com/rooklift/nibbler))<br>[How to install Stockfish](#nibbler)<br>[Change settings](#nibbler-1) |
 |:---|:---|
 | [![][encroissant]][encroissant] | [![][nibbler]][nibbler] |
-| [Arena](http://www.playwitharena.de/)<br>[How to install Stockfish](#arena)<br>[Change settings](#arena-1) | [Lichess Local Engine](https://github.com/fitztrev/lichess-tauri/releases/latest) ([source code](https://github.com/fitztrev/lichess-tauri)) (**WIP**)<br>[How to install Stockfish](#lichess-local-engine)<br>[Change settings](#lichess) |
+| **[Arena](http://www.playwitharena.de/)**<br>[How to install Stockfish](#arena)<br>[Change settings](#arena-1) | **[Lichess Local Engine](https://github.com/fitztrev/lichess-tauri/releases/latest)** ([source code](https://github.com/fitztrev/lichess-tauri)) (**WIP**)<br>[How to install Stockfish](#lichess-local-engine)<br>[Change settings](#lichess) |
 | [![][arena]][arena] | [![][lichesslocalengine]][lichesslocalengine] |
-| [BanksiaGUI](https://banksiagui.com/download/) | [Cutechess](https://github.com/cutechess/cutechess/releases/latest) ([source code](https://github.com/cutechess/cutechess)) |
+| **[BanksiaGUI](https://banksiagui.com/download/)** | **[Cutechess](https://github.com/cutechess/cutechess/releases/latest)** ([source code](https://github.com/cutechess/cutechess)) |
 | [![][banksia]][banksia] | [![][cutechess]][cutechess] |
-| [ChessX](https://chessx.sourceforge.io) ([source code](https://sourceforge.net/projects/chessx/)) | [LiGround](https://github.com/ml-research/liground/releases/latest) ([source code](https://github.com/ml-research/liground)) |
+| **[ChessX](https://chessx.sourceforge.io)** ([source code](https://sourceforge.net/projects/chessx/)) | **[LiGround](https://github.com/ml-research/liground/releases/latest)** ([source code](https://github.com/ml-research/liground)) |
 | [![][chessx]][chessx] | [![][liground]][liground] |
-| [Lucas Chess](https://lucaschess.pythonanywhere.com/downloads) ([source code](https://github.com/lukasmonk/lucaschessR2)) | [Scid vs. PC](https://scidvspc.sourceforge.net/#toc3) ([source code](https://sourceforge.net/projects/scidvspc/)) |
+| **[Lucas Chess](https://lucaschess.pythonanywhere.com/downloads)** ([source code](https://github.com/lukasmonk/lucaschessR2)) | **[Scid vs. PC](https://scidvspc.sourceforge.net/#toc3)** ([source code](https://sourceforge.net/projects/scidvspc/)) |
 | [![][lucaschess]][lucaschess] | [![][scidvspc]][scidvspc] |
-| [XBoard](https://www.gnu.org/software/xboard/#download) ([source code](https://ftp.gnu.org/gnu/xboard/)) |  |
+| **[XBoard](https://www.gnu.org/software/xboard/#download)** ([source code](https://ftp.gnu.org/gnu/xboard/)) |  |
 | [![][xboard]][xboard] |  |
-
 
 #### Mobile
 
@@ -205,3 +192,14 @@ _Note: Please check our [FAQ guide](Stockfish-FAQ#optimal-settings) to set the o
     <img src="https://user-images.githubusercontent.com/63931154/206903150-e0fa28c8-60dd-4f82-aea2-5cf35c6fa56d.png" width="300"><br>
     <img src="https://user-images.githubusercontent.com/63931154/206903463-d96e3a59-52b6-4966-aed2-716c9f9c6c24.png" width="300">
 
+[encroissant]: https://github.com/official-stockfish/Stockfish/assets/63931154/e7b46c8a-6d96-49c7-b3a3-885a7a450037
+[nibbler]: https://github.com/official-stockfish/Stockfish/assets/63931154/06d67bf8-4ed8-466f-a79d-c185c6103d51
+[arena]: https://github.com/official-stockfish/Stockfish/assets/63931154/c166fda2-2fd2-45e2-9239-d24222e5fb71
+[lichesslocalengine]: https://github.com/official-stockfish/Stockfish/assets/63931154/c5737058-befc-442f-8d65-75f151232269
+[banksia]: https://github.com/official-stockfish/Stockfish/assets/63931154/8aae852c-31f7-4e47-998f-4086fb19681c
+[cutechess]: https://github.com/official-stockfish/Stockfish/assets/63931154/67b6a236-3c50-4808-ad41-51a6c6299453
+[chessx]: https://github.com/official-stockfish/Stockfish/assets/63931154/e0b3df75-ad90-4edf-a70e-b7781db7eca7
+[lucaschess]: https://github.com/official-stockfish/Stockfish/assets/63931154/f4cf7eed-b74f-4e04-b962-fa44a3f2cba5
+[liground]: https://github.com/official-stockfish/Stockfish/assets/63931154/75692235-227a-415f-8e39-1d8f21c36d92
+[scidvspc]: https://github.com/official-stockfish/Stockfish/assets/63931154/d3d9ad5d-29f7-4675-be68-306195e53ca3
+[xboard]: https://github.com/official-stockfish/Stockfish/assets/63931154/e336adf5-b5d7-47b4-81d2-5c276d174648
