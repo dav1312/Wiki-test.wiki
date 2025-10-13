@@ -141,7 +141,7 @@ Stockfish first identifies at least 4 candidate moves, which can be increased us
 
 The engine picks the suboptimal move during search at `depth = 1 + int(Skill Level)` (so level 0 => depth 1, level 10 => depth 11, etc.).
 
-![Stockfish_Skill_Level_UCI_Elo](https://github.com/user-attachments/assets/79f21b64-75c2-46da-879e-b3c2fa9051f6)
+![Stockfish_Skill_Level_UCI_Elo](https://github.com/user-attachments/assets/601bb786-dc57-46aa-b9ca-7da7e0f282a6)
 
 ## Stockfish is slower than expected
 
