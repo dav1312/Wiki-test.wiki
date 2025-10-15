@@ -1,35 +1,3 @@
-Of course. The original wiki entry is very detailed and comprehensive, but it can be overwhelming for a new contributor. The main issues are its length and the intermingling of core workflow steps with deep technical details and reference material.
-
-### Plan for Improvement
-
-1.  **Restructure for Clarity:** Reorganize the document to follow a logical, step-by-step workflow that a contributor would actually follow.
-    *   **One-Time Setup:** Group all initial setup actions together.
-    *   **The Contribution Cycle:** Create a clear, repeatable loop: Sync -> Branch & Code -> Test -> PR.
-    *   **Reference Sections:** Move detailed, non-essential information (like testing methodology definitions and SPSA theory) to the end, using `<details>` to keep them collapsed by default.
-
-2.  **Enhance Readability:**
-    *   **Use a Table of Contents:** For a long document, a TOC is essential for navigation.
-    *   **Improve Headings:** Use more descriptive and action-oriented headings (e.g., "Step 1: Sync Your Fork" instead of just "Keep your fork updated").
-    *   **Consistent Formatting:** Use bold for UI elements, backticks for code/commands, and blockquotes for important notes to create a clear visual hierarchy.
-    *   **Simplify Language:** Break down complex sentences and clarify instructions.
-
-3.  **Improve Understanding:**
-    *   **Add Context:** Add brief introductory sentences to each major section to explain its purpose.
-    *   **Separate "How" from "Why":** For complex topics like SPSA, present the practical "how-to" steps first. Place the theoretical explanation inside a `<details>` block for those who want to learn more.
-    *   **Visual Cues:** Continue using `[!NOTE]`, `[!IMPORTANT]`, and images, as they are effective at drawing attention to key information.
-
-4.  **Strategic Use of `<details>`:**
-    *   Collapse large code blocks (like the sync script).
-    *   Hide reference material (definitions, SPSA theory).
-    *   Collapse long examples (like the pull request commit messages).
-    *   Hide "nice-to-have" but non-essential sections like Git Hooks and Advanced Options.
-
----
-
-### Improved Wiki Entry
-
-Here is the revised version based on the plan above.
-
 # Contributor's Guide
 
 Welcome! This guide outlines the process for contributing code and improvements to Stockfish. Following these steps ensures your changes can be reviewed, tested, and integrated smoothly.
