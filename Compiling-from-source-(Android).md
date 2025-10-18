@@ -53,7 +53,7 @@ The setup process differs for Windows and Linux.
     ```bash
     pacman -S --needed base-devel git wget curl expect
     ```
-    > **Note:**: The `expect` package is optional and only needed if you want to run the test suite. 
+    > **Note:** The `expect` package is optional and only needed if you want to run the test suite. 
 
 3. **Download the Android NDK.** You have two options:
     - **Option A: Direct Download (Recommended).** Go to the [official NDK downloads page](https://developer.android.com/ndk/downloads) and download the latest version for Windows. Unzip it to a simple, memorable location, for example: `C:\Android\Sdk\ndk`.
