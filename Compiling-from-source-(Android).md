@@ -57,8 +57,8 @@ The setup process differs for Windows and Linux.
     *   **Option A: Direct Download (Recommended).** Go to the [official NDK downloads page](https://developer.android.com/ndk/downloads) and download the latest version for Windows. Unzip it to a simple, memorable location, for example: `C:\Android\Sdk\ndk`.
     *   **Option B: Using Android Studio.** If you have Android Studio installed, you can use its SDK manager to install the NDK. It will typically be installed under your Android SDK location (e.g., `C:\Android\Sdk\ndk`).
 
-    > [!NOTE]
-    > The latest LTS version is r23b (23.1.7779620). This will work fine. The minimum version you need is r21e (21.4.7075529).
+> [!NOTE]
+> The latest LTS version is r23b (23.1.7779620). This will work fine. The minimum version you need is r21e (21.4.7075529).
 
 4.  **Link the NDK to MSYS2.** To make the NDK easily accessible, we will create a symbolic link.
     *   First, open the Windows **Command Prompt (CMD) as an Administrator**.
