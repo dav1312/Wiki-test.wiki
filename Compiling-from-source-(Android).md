@@ -90,7 +90,7 @@ The setup process differs for Windows and Linux.
 1. **Install Build Tools.** Use your system's package manager to install the necessary tools.
     - On Debian/Ubuntu: `sudo apt update && sudo apt install build-essential git wget curl expect`
 
-    > **Note:** The `expect` package is optional and only needed if you want to run the test suite.
+        > **Note:** The `expect` package is optional and only needed if you want to run the test suite.
 
 2. **Download the Android NDK.** Go to the [official NDK downloads page](https://developer.android.com/ndk/downloads) and download the latest version for Linux. Unzip it to a location you can easily access (e.g., `/home/user/Android/Sdk/ndk/`).
 
