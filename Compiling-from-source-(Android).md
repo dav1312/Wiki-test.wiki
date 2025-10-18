@@ -34,7 +34,7 @@ You must choose the correct architecture for your device.
 Most modern devices use `armv8`.
 
 - `armv8-dotprod`: For the latest ARM CPUs with dot product support (best performance).
-- `armv8`: For modern 64-bit ARM CPUs (recommended).
+- `armv8`: For modern 64-bit ARM CPUs (most common).
 - `armv7-neon`: For older 32-bit ARM CPUs with NEON support.
 - `armv7`: For very old 32-bit ARM CPUs without NEON.
 
@@ -59,7 +59,7 @@ The setup process differs for Windows and Linux.
     - **Option A: Direct Download (Recommended).** Go to the [official NDK downloads page](https://developer.android.com/ndk/downloads) and download the latest version for Windows. Unzip it to a simple, memorable location, for example: `C:\Android\Sdk\ndk`.
     - **Option B: Using Android Studio.** If you have Android Studio installed, you can use its SDK manager to install the NDK. It will typically be installed under your Android SDK location (e.g., `C:\Android\Sdk\ndk`).
 
-    > **Note:** The latest LTS version is r23b (23.1.7779620). This will work fine. The minimum version you need is r21e (21.4.7075529).
+    > **Note:** The minimum version required is r21e (21.4.7075529).
 
 4. **Link the NDK to MSYS2.** To make the NDK easily accessible, we will create a symbolic link.
     - First, open the Windows **Command Prompt (CMD) as an Administrator**.
@@ -97,7 +97,7 @@ The setup process differs for Windows and Linux.
 
 2. **Download the Android NDK.** Go to the [official NDK downloads page](https://developer.android.com/ndk/downloads) and download the latest version for Linux. Unzip it to a location you can easily access (e.g., `/home/user/Android/Sdk/ndk/`).
 
-    > **Note:** The latest LTS version is r23b (23.1.7779620). This will work fine. The minimum version you need is r21e (21.4.7075529).
+    > **Note:** The minimum version required is r21e (21.4.7075529).
 
 3. **Set the NDK Path and Verify.** Add the NDK compiler to your terminal's `PATH`. Replace `<path_to_your_ndk_folder>` with the actual path where you unzipped the NDK.
     ```bash
