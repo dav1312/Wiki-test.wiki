@@ -34,7 +34,7 @@ You must choose the correct architecture for your device.
 Most modern devices use `armv8`.
 
 - `armv8-dotprod`: For the latest ARM CPUs with dot product support (best performance).
-- `armv8`: For modern 64-bit ARM CPUs (most common).
+- `armv8`: For modern 64-bit ARM CPUs (recommended).
 - `armv7-neon`: For older 32-bit ARM CPUs with NEON support.
 - `armv7`: For very old 32-bit ARM CPUs without NEON.
 
