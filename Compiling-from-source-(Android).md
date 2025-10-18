@@ -42,7 +42,8 @@ Most modern devices use `armv8`.
 
 The setup process differs for Windows and Linux.
 
-##### For Windows (using MSYS2)
+<details>
+    <summary>For Windows (using MSYS2)</summary>
 
 1.  **Install MSYS2.** Download and install MSYS2 from [msys2.org](https://www.msys2.org/).
 
@@ -56,8 +57,8 @@ The setup process differs for Windows and Linux.
     *   **Option A: Direct Download (Recommended).** Go to the [official NDK downloads page](https://developer.android.com/ndk/downloads) and download the latest version for Windows. Unzip it to a simple, memorable location, for example: `C:\Android\Sdk\ndk`.
     *   **Option B: Using Android Studio.** If you have Android Studio installed, you can use its SDK manager to install the NDK. It will typically be installed under your Android SDK location (e.g., `C:\Android\Sdk\ndk`).
 
-> [!NOTE]
-> The latest LTS version is r23b (23.1.7779620). This will work fine. The minimum version you need is r21e (21.4.7075529).
+    > [!NOTE]
+    > The latest LTS version is r23b (23.1.7779620). This will work fine. The minimum version you need is r21e (21.4.7075529).
 
 4.  **Link the NDK to MSYS2.** To make the NDK easily accessible, we will create a symbolic link.
     *   First, open the Windows **Command Prompt (CMD) as an Administrator**.
@@ -82,7 +83,10 @@ The setup process differs for Windows and Linux.
     ```
     If you get a "command not found" error, please check your paths.
 
-##### For Linux
+</details>
+
+<details>
+    <summary>For Linux</summary>
 
 1.  **Install Build Tools.** Use your system's package manager to install the necessary tools.
     *   On Debian/Ubuntu: `sudo apt update && sudo apt install build-essential git wget curl expect`
@@ -103,6 +107,8 @@ The setup process differs for Windows and Linux.
     ```bash
     $ aarch64-linux-android21-clang++ --version
     ```
+
+</details>
 
 #### Step 2: Build Stockfish
 
