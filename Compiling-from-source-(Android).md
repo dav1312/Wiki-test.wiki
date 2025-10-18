@@ -45,13 +45,15 @@ The setup process differs for Windows and Linux.
 <details>
     <summary>For Windows (using MSYS2)</summary>
 
-1. **Install MSYS2.** Download and install MSYS2 from [msys2.org](https://www.msys2.org/).
+1. **Install MSYS2.** Please see [how to compile on Windows](#windows) for detailed instructions on installing and updating MSYS2.
+
+    > **Note:** You only need to install the basic MSYS environment. You do not need any of the MINGW64, MINGW32 nor the CLANG64 compiler toolchain for an Android build. We will use the Android NDK compiler toolchain instead.
 
 2. **Install Build Tools.** Once MSYS2 is installed, open the MSYS2 MINGW64 terminal and run the following command to install the necessary tools.
     ```bash
     pacman -S --needed base-devel git wget curl expect
     ```
-    > **Notes:** The `expect` package is optional and only needed if you want to run the test suite. We will use the compiler from the Android NDK, not the MinGW compilers.
+    > **Note:**: The `expect` package is optional and only needed if you want to run the test suite. 
 
 3. **Download the Android NDK.** You have two options:
     - **Option A: Direct Download (Recommended).** Go to the [official NDK downloads page](https://developer.android.com/ndk/downloads) and download the latest version for Windows. Unzip it to a simple, memorable location, for example: `C:\Android\Sdk\ndk`.
@@ -87,10 +89,11 @@ The setup process differs for Windows and Linux.
 <details>
     <summary>For Linux</summary>
 
-1. **Install Build Tools.** Use your system's package manager to install the necessary tools.
-    - On Debian/Ubuntu: `sudo apt update && sudo apt install build-essential git wget curl expect`
-
-        > **Note:** The `expect` package is optional and only needed if you want to run the test suite.
+1. **Install Build Tools.** Use your system's package manager to install the necessary tools. On Debian/Ubuntu-based systems, run:
+    ```bash
+    sudo apt update && sudo apt install build-essential git wget curl expect
+    ```
+    > **Note:** The `expect` package is optional and only needed if you want to run the test suite.
 
 2. **Download the Android NDK.** Go to the [official NDK downloads page](https://developer.android.com/ndk/downloads) and download the latest version for Linux. Unzip it to a location you can easily access (e.g., `/home/user/Android/Sdk/ndk/`).
 
