@@ -14,37 +14,38 @@
 
 ### Repository Management
 
-| Repository | Primary Link | Maintainers / Collaborators |
-| :--- | :--- | :--- |
-| **Stockfish** | [GitHub](https://github.com/official-stockfish/Stockfish) | **Active:** [disservin], [snicolet], [vondele]<br>**Inactive:** [glinscott], [mcostalba], [zamar][zamar], [locutus2] |
-| **Fishtest** | [GitHub](https://github.com/official-stockfish/fishtest) | **Maintainers:** [ppigazzini]<br>**Collaborators:** [zungur]<br>**Inactive:** [tomtor][tomtor], [stefano80][stefano80], [glinscott] |
-| **NN Trainer** | [GitHub](https://github.com/official-stockfish/nnue-pytorch) | [Sopel97], [vondele], [glinscott], [xu-shawn][xu-shawn] |
-| **Website** | [GitHub](https://github.com/official-stockfish/stockfish-web) | [daylen], [dav1312] |
-| **Books** | [GitHub](https://github.com/official-stockfish/books) | [vondele], [snicolet], [disservin] |
+| Repository | Link | Maintainers | Collaborators |
+| :--- | :--- | :--- | :--- |
+| **Stockfish** | [Stockfish](https://github.com/official-stockfish/Stockfish) | **Active:** [disservin], [snicolet], [vondele]<br>**Inactive:** [glinscott], [mcostalba], [zamar][zamar], [locutus2] | - |
+| **Fishtest** | [fishtest](https://github.com/official-stockfish/fishtest) | **Maintainers:** [ppigazzini]<br>**Inactive:** [tomtor][tomtor], [stefano80][stefano80], [glinscott] | [zungur] |
+| **NN Trainer** | [nnue-pytorch](https://github.com/official-stockfish/nnue-pytorch) | [Sopel97], [vondele], [glinscott], [xu-shawn][xu-shawn] | - |
+| **Website** | [stockfish-web](https://github.com/official-stockfish/stockfish-web) | [daylen], [dav1312] | - |
+| **Books** | [books](https://github.com/official-stockfish/books) | [vondele], [snicolet], [disservin] | - |
 
 -----
 
 ## Infrastructure & Hosting
 
-### Fishtest & Data
+### Fishtest
 
-| Service | Link / Resource | Owner / Admin | Maintainers / Collaborators |
+| Service | Link / Resource | Owner | Maintainers |
 | :--- | :--- | :--- | :--- |
-| **VPS** | [tests.stockfishchess.org](https://tests.stockfishchess.org) | [glinscott] | [ppigazzini], [zungur] |
+| **VPS** | [tests.stockfishchess.org](https://tests.stockfishchess.org) / [tests.stockfishchess.org/nns](https://tests.stockfishchess.org/nns) | [glinscott] | [ppigazzini], [zungur] |
 | **Networks** | [data.stockfishchess.org](https://tests.stockfishchess.org/nns) | [glinscott] | [ppigazzini], [zungur] |
-| **Backups** | S3 Mongodb & Nets | [glinscott] | — |
-| **Hugging Face** | [official-stockfish](https://huggingface.co/official-stockfish) | [vondele], [disservin] | **Collaborator:** [robertnurnberg] |
+| **Backups** | S3 Mongodb & Nets | [glinscott] | - |
 
-### History & Records
+### Historical data
 
-| Resource | Owner(s) |
-| :--- | :--- |
-[fishcooking-results](https://groups.google.com/g/fishcooking-results) | [ppigazzini], [vondele], [zungur] |
-[fishcooking\_results](https://groups.google.com/g/fishcooking_results) | [mcostalba] |
+| Resource | Link | Owner(s) |
+| :--- | :--- | :--- |
+| **Hugging Face** | [official-stockfish](https://huggingface.co/official-stockfish) | **Admins:** [vondele], [disservin]<br>**Contributor:** [robertnurnberg] |
+| **Archived releases** | [drive.google.com](https://drive.google.com/drive/folders/1nzrHOyZMFm4LATjF5ToRttCU0rHXGkXI) | [daylen] | - |
+| **Past Tests (a)** | [fishcooking-results](https://groups.google.com/g/fishcooking-results) | [ppigazzini], [vondele], [zungur] |
+| **Past Tests (b)** | [fishcooking\_results](https://groups.google.com/g/fishcooking_results) | [mcostalba] |
 
 ### Main Website
 
-| Component | Resource | Details / Owner |
+| Component | Resource | Owner |
 | :--- | :--- | :--- |
 | **Hosting** | [stockfishchess.org](https://stockfishchess.org/) | [daylen] |
 | **Domain** | stockfishchess.org | [daylen] |
