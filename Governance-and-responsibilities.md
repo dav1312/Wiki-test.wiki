@@ -16,8 +16,8 @@
 
 | Repository | Link | Maintainers | Collaborators |
 | :--- | :--- | :--- | :--- |
-| **Stockfish** | [Stockfish](https://github.com/official-stockfish/Stockfish) | **Active:** [disservin], [snicolet], [vondele]<br>**Inactive:** [glinscott], [mcostalba], [zamar][zamar], [locutus2] | - |
-| **Fishtest** | [fishtest](https://github.com/official-stockfish/fishtest) | **Maintainers:** [ppigazzini]<br>**Inactive:** [tomtor][tomtor], [stefano80][stefano80], [glinscott] | [zungur] |
+| **Stockfish** | [Stockfish](https://github.com/official-stockfish/Stockfish) | [disservin], [snicolet], [vondele]<br>***Inactive:** [glinscott], [mcostalba], [zamar][zamar], [locutus2]* | - |
+| **Fishtest** | [fishtest](https://github.com/official-stockfish/fishtest) | [ppigazzini]<br>***Inactive:** [tomtor][tomtor], [stefano80][stefano80], [glinscott]* | [zungur] |
 | **NN Trainer** | [nnue-pytorch](https://github.com/official-stockfish/nnue-pytorch) | [Sopel97], [vondele], [glinscott], [xu-shawn][xu-shawn] | - |
 | **Website** | [stockfish-web](https://github.com/official-stockfish/stockfish-web) | [daylen], [dav1312] | - |
 | **Books** | [books](https://github.com/official-stockfish/books) | [vondele], [snicolet], [disservin] | - |
@@ -28,7 +28,7 @@
 
 ### Fishtest
 
-| Service | Link / Resource | Owner | Maintainers |
+| Service | Link | Owner | Maintainers |
 | :--- | :--- | :--- | :--- |
 | **VPS** | [tests.stockfishchess.org](https://tests.stockfishchess.org) / [tests.stockfishchess.org/nns](https://tests.stockfishchess.org/nns) | [glinscott] | [ppigazzini], [zungur] |
 | **Networks** | [data.stockfishchess.org](https://tests.stockfishchess.org/nns) | [glinscott] | [ppigazzini], [zungur] |
@@ -36,31 +36,30 @@
 
 ### Historical data
 
-| Resource | Link | Owner(s) |
-| :--- | :--- | :--- |
-| **Hugging Face** | [official-stockfish](https://huggingface.co/official-stockfish) | **Admins:** [vondele], [disservin]<br>**Contributor:** [robertnurnberg] |
+| Resource | Link / Resource | Owner / Admin | Contributor |
+| :--- | :--- | :--- | :--- |
+| **Hugging Face** | [official-stockfish](https://huggingface.co/official-stockfish) | [vondele], [disservin]| [robertnurnberg] |
 | **Archived releases** | [drive.google.com](https://drive.google.com/drive/folders/1nzrHOyZMFm4LATjF5ToRttCU0rHXGkXI) | [daylen] | - |
-| **Past Tests (a)** | [fishcooking-results](https://groups.google.com/g/fishcooking-results) | [ppigazzini], [vondele], [zungur] |
-| **Past Tests (b)** | [fishcooking\_results](https://groups.google.com/g/fishcooking_results) | [mcostalba] |
+| **Past Tests (a)** | [fishcooking-results](https://groups.google.com/g/fishcooking-results) | [ppigazzini], [vondele], [zungur] | - |
+| **Past Tests (b)** | [fishcooking\_results](https://groups.google.com/g/fishcooking_results) | [mcostalba] | - |
 
 ### Main Website
 
 | Component | Resource | Owner |
 | :--- | :--- | :--- |
-| **Hosting** | [stockfishchess.org](https://stockfishchess.org/) | [daylen] |
-| **Domain** | stockfishchess.org | [daylen] |
+| **Domain** | [stockfishchess.org](https://stockfishchess.org/) | [daylen] |
 | **CDN** | Content Delivery | [daylen] |
 
 -----
 
 ## Social Media & Community
 
-| Platform | Link | Owner / Admins |
-| :--- | :--- | :--- |
-| **Discord** | [Join Server](https://discord.gg/GWDRS3kU6R) | **Owner:** [disservin]<br>**Admins:** [Sopel97], [vondele] |
-| **Twitter** | [@stockfishchess](https://twitter.com/stockfishchess) | [daylen] |
-| **Bluesky** | [@stockfishchess.org](https://bsky.app/profile/stockfishchess.org) | [dav1312] |
-| **Facebook** | [stockfishchess](https://www.facebook.com/stockfishchess) | [daylen] |
+| Platform | Link | Owner | Admin |
+| :--- | :--- | :--- | :--- |
+| **Discord** | [Join Server](https://discord.gg/GWDRS3kU6R) | [disservin]| [Sopel97], [vondele]
+| **Twitter** | [@stockfishchess](https://twitter.com/stockfishchess) | [daylen] | - |
+| **Bluesky** | [@stockfishchess.org](https://bsky.app/profile/stockfishchess.org) | [dav1312] | - |
+| **Facebook** | [stockfishchess](https://www.facebook.com/stockfishchess) | [daylen] | - |
 
 [glinscott]: https://github.com/glinscott
 [mcostalba]: https://github.com/mcostalba
