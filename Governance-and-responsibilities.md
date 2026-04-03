@@ -1,11 +1,5 @@
 ## Stockfish Organization
 
-### Metadata
-
-| Link | Type | Owners |
-| :--- | :--- | :--- |
-| https://github.com/official-stockfish | Organization, GitHub Team for Open Source | [glinscott], [mcostalba], [zamar], [snicolet], [vondele], [disservin] |
-
 ### Role Permissions
 
 | Role | Access Level | Description |
@@ -13,6 +7,12 @@
 | **Owners** | Admin (Org-wide) | Full access to all repos; can manage members and roles. |
 | **Maintainers** | Admin (Repo) | Administrative permissions for specific repositories. |
 | **Collaborators** | Write | Permission to push changes to specific repositories. |
+
+### Metadata
+
+| Link | Type | Owners |
+| :--- | :--- | :--- |
+| https://github.com/official-stockfish | Organization, GitHub Team for Open Source | [glinscott], [mcostalba], [zamar], [snicolet], [vondele], [disservin] |
 
 -----
 
