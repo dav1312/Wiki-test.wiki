@@ -12,7 +12,7 @@
 
 | Link | Type | Owners |
 | :--- | :--- | :--- |
-| https://github.com/official-stockfish | Organization, GitHub Team for Open Source | [glinscott], [mcostalba], [zamar], [snicolet], [vondele], [disservin] |
+| [official-stockfish](https://github.com/official-stockfish) | Organization, GitHub Team for Open Source | [glinscott], [mcostalba], [zamar], [snicolet], [vondele], [disservin] |
 
 -----
 
