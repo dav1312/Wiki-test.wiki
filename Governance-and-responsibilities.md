@@ -1,6 +1,10 @@
 ## Stockfish Organization
 
-**GitHub Organization**: [official-stockfish](https://github.com/official-stockfish)
+### Metadata
+
+| Link | Type | Owners |
+| :--- | :--- | :--- |
+| https://github.com/official-stockfish | Organization, GitHub Team for Open Source | [glinscott], [mcostalba], [zamar], [snicolet], [vondele], [disservin] |
 
 ### Role Permissions
 
@@ -28,11 +32,11 @@
 
 ### Fishtest
 
-| Service | Link | Owner | Maintainers |
-| :--- | :--- | :--- | :--- |
-| **VPS** | [tests.stockfishchess.org](https://tests.stockfishchess.org) | [glinscott] | [ppigazzini], [zungur] |
-| **Networks** | [data.stockfishchess.org](https://tests.stockfishchess.org/nns) / [tests.stockfishchess.org/nns](https://tests.stockfishchess.org/nns) | [glinscott] | [ppigazzini], [zungur] |
-| **AWS S3 Backups** | Mongodb & Nets | [glinscott] | - |
+| Service | Link | Owner | Maintainers | Contributors |
+| :--- | :--- | :--- | :--- | :--- |
+| **VPS** | [tests.stockfishchess.org](https://tests.stockfishchess.org) | [glinscott] | [ppigazzini], [zungur] | - |
+| **Networks** | [data.stockfishchess.org](https://tests.stockfishchess.org/nns) / [tests.stockfishchess.org/nns](https://tests.stockfishchess.org/nns) | [glinscott] | [ppigazzini], [zungur] | - |
+| **AWS S3 Backups** | Mongodb & Nets | [glinscott] | [ppigazzini] | [vondele], [disservin] |
 
 ### Historical data
 
