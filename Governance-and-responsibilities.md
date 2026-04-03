@@ -39,7 +39,7 @@
 | Resource | Link / Resource | Owner / Admin | Contributor |
 | :--- | :--- | :--- | :--- |
 | **Hugging Face** | [official-stockfish](https://huggingface.co/official-stockfish) | [vondele], [disservin]| [robertnurnberg] |
-| **Archived releases** | [drive.google.com](https://drive.google.com/drive/folders/1nzrHOyZMFm4LATjF5ToRttCU0rHXGkXI) | [daylen] | - |
+| **Archived Releases** | [drive.google.com](https://drive.google.com/drive/folders/1nzrHOyZMFm4LATjF5ToRttCU0rHXGkXI) | [daylen] | - |
 | **Past Tests (a)** | [fishcooking-results](https://groups.google.com/g/fishcooking-results) | [ppigazzini], [vondele], [zungur] | - |
 | **Past Tests (b)** | [fishcooking\_results](https://groups.google.com/g/fishcooking_results) | [mcostalba] | - |
 
