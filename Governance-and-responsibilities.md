@@ -30,8 +30,8 @@
 
 | Service | Link | Owner | Maintainers |
 | :--- | :--- | :--- | :--- |
-| **VPS** | [tests.stockfishchess.org](https://tests.stockfishchess.org) / [tests.stockfishchess.org/nns](https://tests.stockfishchess.org/nns) | [glinscott] | [ppigazzini], [zungur] |
-| **Networks** | [data.stockfishchess.org](https://tests.stockfishchess.org/nns) | [glinscott] | [ppigazzini], [zungur] |
+| **VPS** | [tests.stockfishchess.org](https://tests.stockfishchess.org) | [glinscott] | [ppigazzini], [zungur] |
+| **Networks** | [data.stockfishchess.org](https://tests.stockfishchess.org/nns) / [tests.stockfishchess.org/nns](https://tests.stockfishchess.org/nns) | [glinscott] | [ppigazzini], [zungur] |
 | **Backups** | S3 Mongodb & Nets | [glinscott] | - |
 
 ### Historical data
