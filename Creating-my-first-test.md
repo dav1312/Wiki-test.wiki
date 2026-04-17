@@ -225,7 +225,6 @@ Once your change has passed the required tests and you are confident in it, it's
 | **Is the commit message high-quality?** | It should explain the **what** and the **why** of your change. This message becomes the PR description. |
 | **Did you include test results?** | Link to the passed STC and LTC tests on Fishtest. |
 | **Did you include the new bench signature?** | The last line of your commit message must be either `No functional change` or `Bench: XXXXXXX`. |
-| **Is your patch portable?** | Your PR will be automatically tested on various compilers via GitHub Actions. You can test this yourself beforehand by pushing your branch to a branch named `github_ci` on your fork. |
 
 <details>
 <summary><strong>Click to see examples of high-quality commit messages</strong></summary>
