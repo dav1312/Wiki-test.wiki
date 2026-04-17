@@ -217,13 +217,15 @@ Once your change has passed the required tests and you are confident in it, it's
 
 ### Pull Request Checklist
 
-*   ✅ **Is your branch up-to-date?** [Sync your fork](#step-1-sync-your-fork) and merge the latest `master` into your feature branch to resolve any conflicts.
-*   ✅ **Is it a single commit?** If your branch has multiple messy commits, "squash" them into a single, clean commit.
-*   ✅ **Is the code clean?** Ensure your code matches the surrounding style, with no trailing whitespace.
-*   ✅ **Is the commit message high-quality?** It should explain the "what" and the "why" of your change. This message becomes the PR description.
-*   ✅ **Did you include test results?** Link to the passed STC and LTC tests on Fishtest.
-*   ✅ **Did you include the new bench signature?** The last line of your commit message must be either `No functional change` or `Bench: XXXXXXX`.
-*   ✅ **Is your patch portable?** Your PR will be automatically tested on various compilers via GitHub Actions. You can test this yourself beforehand by pushing your branch to a branch named `github_ci` on your fork.
+| Checklist item | Details |
+|:--|:--|
+| ✅ **Is your branch up-to-date?** | [Sync your fork](#step-1-sync-your-fork) and merge the latest `master` into your feature branch to resolve any conflicts. |
+| ✅ **Is it a single commit?** | If your branch has multiple messy commits, "squash" them into a single, clean commit. |
+| ✅ **Is the code clean?** | We use clang-format to format the code. |
+| ✅ **Is the commit message high-quality?** | It should explain the **what** and the **why** of your change. This message becomes the PR description. |
+| ✅ **Did you include test results?** | Link to the passed STC and LTC tests on Fishtest. |
+| ✅ **Did you include the new bench signature?** | The last line of your commit message must be either `No functional change` or `Bench: XXXXXXX`. |
+| ✅ **Is your patch portable?** | Your PR will be automatically tested on various compilers via GitHub Actions. You can test this yourself beforehand by pushing your branch to a branch named `github_ci` on your fork. |
 
 <details>
 <summary><strong>Click to see examples of high-quality commit messages</strong></summary>
