@@ -1,14 +1,10 @@
 ## Stockfish Organization
 
-### Role Permissions
-
 | Role | Access Level | Description |
 | :--- | :--- | :--- |
 | **Owners** | Admin (Org-wide) | Full access to all repos; can manage members and roles. |
 | **Maintainers** | Admin (Repo) | Administrative permissions for specific repositories. |
 | **Collaborators** | Write | Permission to push changes to specific repositories. |
-
-### Metadata
 
 | Link | Type | Owners |
 | :--- | :--- | :--- |
