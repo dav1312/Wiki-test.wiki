@@ -298,11 +298,18 @@ Changes that only improve speed (nodes per second) without altering search logic
 <details>
 <summary><strong>Advanced Fishtest Options</strong></summary>
 
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/140a383e-5078-451f-8704-523984d62a0a" />
+
 These options are on the test creation page and should only be used if you know what you are doing.
-*   **Auto-purge**: Toggles the automatic removal of statistically insignificant results. Useful to disable for time management tests.
-*   **Time odds**: Uses different time controls for the base and test branches.
-*   **Custom book**: Allows using a [custom opening book](https://github.com/official-stockfish/fishtest/wiki/Fishtest-faq#how-to-use-custom-books) for tests.
-*   **Disable adjudication**: Prevents Fishtest from ending games early based on score.
+
+| Option | Description |
+|:---|:---|
+| **Auto-purge** | Toggles the automatic removal of statistically insignificant results. Useful to disable for time management tests. |
+| **Time odds** | Uses different time controls for the base and test branches. |
+| **No adjudication** | Prevents Fishtest from ending games early based on score. |
+| **Arch filter** | Run the test only on workers whose architecture matches a regex (search match).<br>Example: substring `bmi` or regex `^armv(7\|8)(?:-.*)?$`, `^x86-64-(avx\|vnni)512.*$`.<br>*Note: Active workers’ architecture strings are listed in FFishtest homepage under the "Workers" section.* |
+| **Custom book** | Allows using a [custom opening book](https://github.com/official-stockfish/fishtest/wiki/Fishtest-faq#how-to-use-custom-books) for tests. |
+
 </details>
 
 <details>
