@@ -266,7 +266,7 @@ This section provides guidelines for choosing the correct test parameters on Fis
 <details>
 <summary><strong>Click to view Testing Definitions</strong></summary>
 
-*   **Simplification**: A change that makes the code clearer, smaller, or more efficient without changing functionality.
+*   **Simplification**: A change that makes the code clearer, smaller. If you're not sure whether your test is a simplification, ask on Discord.
 *   **Bug Fix**: A change that fixes a confirmed bug. These should be discussed on Discord first.
 *   **TC**: Time Control (e.g., `10+0.1` is 10 seconds + 0.1s increment per move).
 *   **STC**: Short Time Control (`10+0.1`).
