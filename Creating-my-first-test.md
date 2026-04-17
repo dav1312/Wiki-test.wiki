@@ -278,8 +278,10 @@ This section provides guidelines for choosing the correct test parameters on Fis
 ### Standard Testing (for most functional changes)
 This is the workhorse for ensuring only robust, Elo-positive patches are merged.
 
-1.  Run a test at **STC** (`10+0.1`) with standard SPRT bounds `[-0.75, 0.75]`.
-2.  If the STC test passes, run a new test at **LTC** (`60+0.6`) with standard SPRT bounds `[0.0, 1.0]`.
+1.  Run your test with the "**Test Type**": STC
+2.  If the STC test passes, create a new test with the "**Test Type**": LTC
+> [!TIP]
+> If Stockfish master hasn’t changed since your first test, press "**Reschedule**" in that test, it will copy most details into the new test automatically.
 3.  If the LTC test passes, you are ready to [create a pull request](#submitting-your-pull-request).
 
 ### Simplifications and Bug Fixes
