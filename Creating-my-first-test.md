@@ -282,6 +282,9 @@ This section provides guidelines for choosing the correct test parameters on Fis
 *   **SPRT(x,y)**: A [Sequential Probability Ratio Test](https://en.wikipedia.org/wiki/Sequential_probability_ratio_test) with Elo bounds of [elo0, elo1]. The test stops when it's statistically confident the true Elo gain is outside this range.
 </details>
 
+> [!IMPORTANT]  
+> Don't stop a Standard test unless you found a critical early bug you wish to fix and resubmit.
+
 ### Standard Testing (for most functional changes)
 This is the workhorse for ensuring only robust, Elo-positive patches are merged.
 
