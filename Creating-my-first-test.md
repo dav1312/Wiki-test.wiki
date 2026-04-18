@@ -275,11 +275,12 @@ This section provides guidelines for choosing the correct test parameters on Fis
 
 *   **Simplification**: A change that makes the code clearer, smaller. If you're not sure whether your test is a simplification, ask on Discord.
 *   **Bug Fix**: A change that fixes a confirmed bug. These should be discussed on Discord first.
-*   **TC**: Time Control (e.g., `10+0.1` is 10 seconds + 0.1s increment per move).
-*   **STC**: Short Time Control (`10+0.1`).
-*   **LTC**: Long Time Control (`60+0.6`).
+*   **TC**: Time Control.
+*   **STC**: Short Time Control.
+*   **LTC**: Long Time Control.
+*   **VLTC**: Very Long Time Control.
 *   **SMP**: Symmetric Multi-Processing (multi-threaded) tests.
-*   **SPRT(x,y)**: A [Sequential Probability Ratio Test](https://en.wikipedia.org/wiki/Sequential_probability_ratio_test) with Elo bounds of [elo0, elo1]. The test stops when it's statistically confident the true Elo gain is outside this range.
+*   **SPRT(x,y)**: [Sequential Probability Ratio Test](https://en.wikipedia.org/wiki/Sequential_probability_ratio_test) with Elo bounds of [elo0, elo1].
 </details>
 
 > [!IMPORTANT]  
