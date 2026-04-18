@@ -344,6 +344,7 @@ This script can automatically run the bench and insert the signature into your c
 
 ```bash
 #!/bin/sh
+
 set -e
 
 if [ -z "$1" ]; then
@@ -369,7 +370,7 @@ make -j build debug=yes
 cd ..
 
 # Obtain signature
-signature=$(./src/stockfish bench 2>&1 | grep "Nodes searched  : " | awk '{print $4}')
+signature=`eval "./src/stockfish bench 2>&1" | grep "Nodes searched  : " | awk '{print $4}'`
 
 # Replace keyword with bench message
 sed -i "/^${ACTIVATION}\$/c\Bench: $signature" "$1"
