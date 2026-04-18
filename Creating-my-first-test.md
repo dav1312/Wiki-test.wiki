@@ -245,11 +245,13 @@ Passed non-regression STC:
 https://tests.stockfishchess.org/tests/view/64305bc720eb941419bdf72e
 LLR: 2.95 (-2.94,2.94) <-1.75,0.25>
 Total: 38008 W: 10234 L: 10021 D: 17753
+Ptnml(0-2): 96, 4151, 10323, 4312, 122
 
 Passed non-regression LTC:
 https://tests.stockfishchess.org/tests/view/6430b76a028b029b01ac9bfd
 LLR: 2.94 (-2.94,2.94) <-1.75,0.25>
 Total: 91232 W: 24686 L: 24547 D: 41999
+Ptnml(0-2): 30, 8721, 27986, 8838, 41
 
 Bench: 4017320
 ```
@@ -258,7 +260,7 @@ Bench: 4017320
 ```
 Set the length of GIT_SHA to 8 characters
 
-Previously, the length of git commit hashes could vary depending on the git environment. This change standardizes it.
+Previously, the length of git commit hashes could vary depending on the git environment.
 
 No functional change
 ```
