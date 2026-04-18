@@ -298,7 +298,7 @@ This is the workhorse for ensuring only robust, Elo-positive patches are merged.
 ### Simplifications and Bug Fixes
 These changes aren't expected to gain Elo, so we test them to ensure they don't *lose* Elo.
 
-*   Follow the standard STC -> LTC procedure, but use **non-regression SPRT bounds**, typically `[-1.75, 0.25]`. This requires the change to be statistically unlikely to lose more than 1.75 Elo.
+*   Follow the standard STC -> LTC procedure, but use **Non-regression SPRT bounds**.
 
 ### Speedups
 Changes that only improve speed (nodes per second) without altering search logic.
