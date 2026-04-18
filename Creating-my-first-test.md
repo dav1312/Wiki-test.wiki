@@ -282,10 +282,14 @@ This section provides guidelines for choosing the correct test parameters on Fis
 *   **LTC**: Long Time Control.
 *   **VLTC**: Very Long Time Control.
 *   **SMP**: Symmetric Multi-Processing (multi-threaded) tests.
+*   **Green**: A test that passed with standard bounds.
+*   **Blue**: A test that passed with non-regression bounds.
+*   **Yellow**: A test that failed but finished with positive Elo.
+*   **Red**: A test that failed.
 *   **SPRT(x,y)**: [Sequential Probability Ratio Test](https://en.wikipedia.org/wiki/Sequential_probability_ratio_test) with Elo bounds of [elo0, elo1].
 </details>
 
-> [!IMPORTANT]  
+> [!IMPORTANT]
 > Don't stop a SPRT test unless you found a critical early bug you wish to fix and resubmit.
 
 ### Standard Testing (for most functional changes)
@@ -294,19 +298,40 @@ This is the workhorse for ensuring only robust, Elo-positive patches are merged.
 1.  Run your test with the "**Test Type**": STC
 2.  If the STC test passes, create a new test with the "**Test Type**": LTC
 > [!TIP]
-> If Stockfish master hasn’t changed since your first test, press "**Reschedule**" in that test, it will copy most details into the new test automatically.
+> If Stockfish master hasn’t changed since your STC test, press "**Reschedule**" in that test, it will copy most details into the new test automatically.
 3.  If the LTC test passes, you are ready to [create a pull request](#submitting-your-pull-request).
+
+---
+
+> [!NOTE]
+> **Scalers**: If you think that your patch will perform better in very long time controls than in shorter ones you might be able to test it at longer time controls than our standard LTC.  
+> Ask on Discord about how to set up a VLTC test.
 
 ### Simplifications and Bug Fixes
 These changes aren't expected to gain Elo, so we test them to ensure they don't *lose* Elo.
 
 *   Follow the standard STC -> LTC procedure, but use **Non-regression SPRT bounds**.
 
-### Speedups
+### Non-functional Changes
+
+> [!IMPORTANT]
+> These changes should include `No functional change` in the last line of the commit message.
+
+#### Cleanups
+
+If your change is purely a non-controversial code cleanup (e.g., renaming variables, removing dead code) and doesn't change the `bench` value, you can create a PR without running Fishtest.
+
+#### Speedups
 Changes that only improve speed (nodes per second) without altering search logic.
 
-1.  **Benchmark locally first.** Use tools like `perf` on Linux or specialized scripts like `pyshbench` or `FishBench` to measure the speedup. A gain of at least **0.5%** is typically required to be considered.
-2.  If the change is complex, it must be tested on Fishtest like a standard functional change, as speedups can have unpredictable effects on search strength. A significant speedup will translate to an Elo gain on Fishtest.
+1.  **Benchmark locally first.** Use tools like [`perf`](https://perf.wiki.kernel.org/index.php/Tutorial#Options_controlling_event_selection) on Linux or specialized scripts like [`pyshbench`](https://github.com/hazzl/pyshbench), [`FishBench`](https://github.com/zardav/FishBench/releases/latest), or [`BuildTester`](http://software.farseer.org/) to measure the speedup. A gain of at least **0.5%** is typically required to be considered.
+> [!TIP]
+> Recommended `perf` command: `$ sudo perf stat -r 5 -a -B -e cycles:u,instructions:u ./stockfish bench > /dev/null`.
+2.  If the change is complex, it must be tested on Fishtest like a standard functional change. A significant speedup will translate to an Elo gain on Fishtest.
+
+#### Refactorings
+
+Code refactors are broad and subjective; maintainers use their judgment to accept them. Style debates are common, acceptance may be subjective; don't take rejection personally.
 
 ## Reference: Advanced Topics & Tools
 
