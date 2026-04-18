@@ -318,9 +318,10 @@ These options are on the test creation page and should only be used if you know 
 | Option | Description |
 |:---|:---|
 | **Auto-purge** | Toggles the automatic removal of statistically insignificant results. Useful to disable for time management tests. |
+| **Arch filter** | Run the test only on workers whose architecture matches a regex (search match).<br>Example: substring `bmi` or regex `^armv(7\|8)(?:-.*)?$`, `^x86-64-(avx\|vnni)512.*$`.<br>*Note: Active workers’ architecture strings are listed in FFishtest homepage under the "Workers" section.* |
+| **Pin Compiler** | Run the test only on workers that match the selected compiler |
 | **Time odds** | Uses different time controls for the base and test branches. |
 | **No adjudication** | Prevents Fishtest from ending games early based on score. |
-| **Arch filter** | Run the test only on workers whose architecture matches a regex (search match).<br>Example: substring `bmi` or regex `^armv(7\|8)(?:-.*)?$`, `^x86-64-(avx\|vnni)512.*$`.<br>*Note: Active workers’ architecture strings are listed in FFishtest homepage under the "Workers" section.* |
 | **Custom book** | Allows using a [custom opening book](https://github.com/official-stockfish/fishtest/wiki/Fishtest-faq#how-to-use-custom-books) for tests. |
 
 </details>
