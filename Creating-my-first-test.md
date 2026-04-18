@@ -196,7 +196,7 @@ Once your branch is on GitHub, you can submit it to Fishtest for performance tes
 4.  **Test repository:** The URL of *your* forked repo (e.g., `https://github.com/yourname/Stockfish`).
 5.  **Test branch:** The name of the branch you just pushed (e.g., `my-new-feature-branch`).
 6.  **Test signature:** Get this by running `./stockfish bench` in your `src` folder. It's the number from the `Nodes searched` line. (Fishtest can often auto-fill this if you include `Bench: XXXXXXX` in your commit message).
-7.  **Choose a Test Type.** For most changes, follow the [Standard Testing Methodology](#standard).
+7.  **Choose a Test Type.** For most changes, follow the [Standard Testing Methodology](#standard-testing-for-most-functional-changes).
 8.  **Info:** Write a short but descriptive summary of your change.
 9.  Click **Submit test**.
 
