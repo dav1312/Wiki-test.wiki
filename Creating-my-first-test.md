@@ -32,7 +32,7 @@ You only need to do this once to prepare your environment.
 *   A recent **C++ compiler**
 *   **Git** installed on your system
 *   A **GitHub account**
-*   A **Git client** (e.g., GitHub Desktop, GitKraken, or the command line)
+*   A **Git client** (e.g., GitHub Desktop, Visual Studio Code, GitKraken, Sourcetree, or the command line)
 
 ### Initial Setup Steps
 
