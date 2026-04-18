@@ -284,7 +284,7 @@ This section provides guidelines for choosing the correct test parameters on Fis
 </details>
 
 > [!IMPORTANT]  
-> Don't stop a Standard test unless you found a critical early bug you wish to fix and resubmit.
+> Don't stop a SPRT test unless you found a critical early bug you wish to fix and resubmit.
 
 ### Standard Testing (for most functional changes)
 This is the workhorse for ensuring only robust, Elo-positive patches are merged.
