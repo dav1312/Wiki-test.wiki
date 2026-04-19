@@ -17,11 +17,16 @@ Welcome! This guide outlines the process for contributing code and improvements 
 
 ## Guiding Principles
 
-*   **Be Respectful:** Always interact politely and kindly. See the [Open Source Etiquette Guidebook](https://css-tricks.com/open-source-etiquette-guidebook/).
-*   **Keep Changes Small:** Submit focused, atomic changes. Small patches are easier to review and understand.
-*   **One Idea Per Test:** Each test should focus on a single idea. Avoid bundling multiple changes into one patch.
-*   **Passing Tests ≠ Automatic Merge:** Your change still needs to be reviewed by maintainers, even if it passes all tests. Complex changes require significant benefits to be considered.
-*   **Join the Community:** Participate in the [Stockfish Discord server][discord]. It's the primary place to communicate with developers and maintainers.
+*   **Be Respectful**  
+Always interact politely and kindly. See the [Open Source Etiquette Guidebook](https://css-tricks.com/open-source-etiquette-guidebook/).
+*   **Keep Changes Small**  
+Submit focused, atomic changes. Small patches are easier to review and understand.
+*   **One Idea Per Test**  
+Each test should focus on a single idea. Avoid bundling multiple changes into one patch.
+*   **Passing Tests ≠ Automatic Merge**  
+Your change still needs to be reviewed by maintainers, even if it passes all tests. Complex changes require significant benefits to be considered.
+*   **Join the Community**  
+Participate in the [Stockfish Discord server][discord]. It's the primary place to communicate with developers and maintainers.
 
 ## Getting Started: One-Time Setup
 
