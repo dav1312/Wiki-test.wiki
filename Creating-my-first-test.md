@@ -44,7 +44,6 @@ You only need to do this once to prepare your environment.
 1.  **Fork the Repository:** Create your personal copy (a "fork") of the official Stockfish repository.
     *   Go to: https://github.com/official-stockfish/Stockfish
     *   Click the **Fork** button in the top-right corner.
-    *   *GitHub Help:* [Fork a Repo](https://help.github.com/articles/fork-a-repo)
 
     ![fork](https://github.com/user-attachments/assets/e427b012-f065-4d77-bb40-e07755bc5d19)
 
